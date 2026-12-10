@@ -374,6 +374,7 @@ screen main_menu():
                 textbutton "GPT" style "cover_secondary" action Start("gpt_full_body_sprite_demo")
                 textbutton "Gemini" style "cover_secondary" action Start("gemini_half_body_sprite_demo")
 
+            textbutton _("侧身立绘") style "cover_quiet" action Start("sprite_turnaround_gallery")
             textbutton _("返回主菜单") style "cover_quiet" action SetScreenVariable("gallery_open", False)
 
     else:

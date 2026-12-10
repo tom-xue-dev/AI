@@ -40,3 +40,5 @@ $python = '.\tools\cosyvoice\.runtime\voice-design\venv\Scripts\python.exe'
 ```
 
 默认跳过已有音频。修改台词后，可加 `--force --only 05_invitation` 重录对应的一条，用 `--seed` 换一个生成版本。游戏只需要脚本里引用的 OGG 文件。
+
+一章里有多个角色或需要给旁白配音时，用 `--voices` 指定角色音色配置。配置和整章生成命令见 [Galgame 角色配音技能](../../skills/galgame-voice-production/SKILL.md)。

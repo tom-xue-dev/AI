@@ -293,6 +293,7 @@ screen navigation():
             textbutton _("Claude 立绘演示") action Start("claude_sprite_demo")
             textbutton _("Gemini 立绘演示") action Start("gemini_half_body_sprite_demo")
             textbutton _("GPT 立绘演示") action Start("gpt_full_body_sprite_demo")
+            textbutton _("DeepSeek 立绘演示") action Start("deepseek_full_body_sprite_demo")
 
         else:
 

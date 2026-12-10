@@ -6,7 +6,6 @@ define c = Character("Claude")
 
 define gpt_dragon = Character("白龙")
 
-define s = Character("fucker")
 
 image bg classroom = Transform("images/classroom.png", xysize=(1920, 1080))
 image claude school = "images/claude school.png"
@@ -43,6 +42,8 @@ label gpt_classroom_encounter:
 
     show expression gpt_full_body_sprite("idle", "neutral") as gpt_dragon_sprite at gpt_full_body_sprite_fit
     gpt_dragon "我刚画完今晚的星图。你看见桌上那张纸了吗？"
+
+    gpt_dragon "我最爱你了"
 
     "你指了指窗边。她的尾巴刚才扫过桌角，星图正挂在尾尖上。"
 

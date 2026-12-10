@@ -345,57 +345,135 @@ style navigation_button_text:
 
 screen main_menu():
 
-    ## 此语句可确保替换掉任何其他菜单屏幕。
     tag menu
+    default gallery_open = False
 
-    add gui.main_menu_background
-
-    ## 此空框可使标题菜单变暗。
-    frame:
-        style "main_menu_frame"
-
-    ## use 语句将其他的屏幕包含进此屏幕。标题屏幕的实际内容在导航屏幕中。
-    use navigation
+    add Transform("images/CG/ever-sunny-city.png", xysize=(config.screen_width, config.screen_height))
 
     if gui.show_name:
+        add "gui/seniora_title.png"
+
+        text "[config.version]":
+            style "cover_version"
+            pos (82, 1007)
+
+    if gallery_open:
+        key "game_menu" action SetScreenVariable("gallery_open", False)
 
         vbox:
-            style "main_menu_vbox"
+            pos (82, 368)
+            spacing 20
 
-            text "[config.name!t]":
-                style "main_menu_title"
+            text _("立绘鉴赏") style "cover_gallery_title"
 
-            text "[config.version]":
-                style "main_menu_version"
+            grid 2 2:
+                spacing 12
+
+                textbutton "DeepSeek" style "cover_secondary" action Start("deepseek_full_body_sprite_demo")
+                textbutton "Claude" style "cover_secondary" action Start("claude_sprite_demo")
+                textbutton "GPT" style "cover_secondary" action Start("gpt_full_body_sprite_demo")
+                textbutton "Gemini" style "cover_secondary" action Start("gemini_half_body_sprite_demo")
+
+            textbutton _("返回主菜单") style "cover_quiet" action SetScreenVariable("gallery_open", False)
+
+    else:
+        vbox:
+            pos (82, 368)
+            spacing 14
+
+            button:
+                style "cover_primary"
+                action Start()
+                default_focus True
+
+                vbox:
+                    yalign 0.5
+                    spacing 2
+
+                    text _("开始序章") style "cover_primary_label"
+                    text _("窗边留座") style "cover_primary_caption"
+
+                text ">" style "cover_primary_arrow" align (1.0, 0.5)
+
+            hbox:
+                spacing 12
+
+                textbutton _("读取游戏") style "cover_secondary" action ShowMenu("load")
+                textbutton _("设置") style "cover_secondary" action ShowMenu("preferences")
+
+            textbutton _("立绘鉴赏") style "cover_quiet" action SetScreenVariable("gallery_open", True)
+
+    hbox:
+        pos (82, 921)
+        spacing 22
+
+        textbutton _("关于") style "cover_footer" action ShowMenu("about")
+        if renpy.variant("pc") or (renpy.variant("web") and not renpy.variant("mobile")):
+            textbutton _("帮助") style "cover_footer" action ShowMenu("help")
+        if renpy.variant("pc"):
+            textbutton _("退出") style "cover_footer" action Quit(confirm=False)
 
 
-style main_menu_frame is empty
-style main_menu_vbox is vbox
-style main_menu_text is gui_text
-style main_menu_title is main_menu_text
-style main_menu_version is main_menu_text
+style cover_primary is button:
+    xsize 368
+    ysize 108
+    xpadding 23
+    background Solid("#f6e6ce")
+    hover_background Solid("#ffe8af")
 
-style main_menu_frame:
-    xsize 420
-    yfill True
+style cover_primary_label is gui_text:
+    size 36
+    bold True
+    color "#20334f"
 
-    background "gui/overlay/main_menu.png"
+style cover_primary_caption is gui_text:
+    size 23
+    color "#4d5971"
 
-style main_menu_vbox:
-    xalign 1.0
-    xoffset -30
-    xmaximum 1200
-    yalign 1.0
-    yoffset -30
+style cover_primary_arrow is gui_text:
+    size 54
+    color "#20334f"
 
-style main_menu_text:
-    properties gui.text_properties("main_menu", accent=True)
+style cover_secondary is button:
+    xsize 178
+    ysize 62
+    background Solid("#13263dd9")
+    hover_background Solid("#324e70f5")
 
-style main_menu_title:
-    properties gui.text_properties("title")
+style cover_secondary_text is button_text:
+    size 27
+    align (0.5, 0.5)
+    idle_color "#f5f6ff"
+    hover_color "#ffdd9f"
 
-style main_menu_version:
-    properties gui.text_properties("version")
+style cover_quiet is button:
+    xsize 368
+    ysize 62
+    xpadding 23
+    background Solid("#13263d99")
+    hover_background Solid("#324e70f5")
+
+style cover_quiet_text is cover_secondary_text:
+    xalign 0.0
+
+style cover_gallery_title is gui_text:
+    size 33
+    color "#fff1d9"
+
+style cover_footer is button:
+    xpadding 0
+    ypadding 8
+
+style cover_footer_text is button_text:
+    size 25
+    idle_color "#edf1f9"
+    hover_color "#ffdd9f"
+    outlines [(1, "#142641cc", 0, 1)]
+
+style cover_version is gui_text:
+    size 19
+    color "#ced9ec"
+    outlines [(1, "#142641cc", 0, 1)]
 
 
 ## 游戏菜单屏幕 ######################################################################
@@ -1530,10 +1608,6 @@ style check_button:
 style nvl_window:
     variant "small"
     background "gui/phone/nvl.png"
-
-style main_menu_frame:
-    variant "small"
-    background "gui/phone/overlay/main_menu.png"
 
 style game_menu_outer_frame:
     variant "small"

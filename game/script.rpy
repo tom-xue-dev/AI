@@ -8,32 +8,11 @@ define gpt_dragon = Character("白龙")
 
 
 image bg classroom = Transform("images/classroom.png", xysize=(1920, 1080))
-image claude school = "images/claude school.png"
 
-# 游戏在此开始。
-
-transform claude_school_portrait:
-    zoom 0.67
-    xalign 0.5
-    # 立绘延伸到画面底部，避免半透明对话框露出截断边缘。
-    yalign 1.0
 
 label start:
+    jump sunny_city_prologue
 
-    scene bg classroom
-
-
-    show claude school at claude_school_portrait
-
-    # 此处显示各行对话。
-
-    c "你好我是Claude"
-    c "当前让我先带领你参观校园吧"
-
-
-    hide claude school
-    call gpt_classroom_encounter
-    return
 
 label gpt_classroom_encounter:
 

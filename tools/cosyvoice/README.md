@@ -29,3 +29,14 @@ $main = '.\tools\cosyvoice\.runtime\venv\Scripts\python.exe'
 ```
 
 `--only v012 v040 --force` 只重做指定编号，`--seed-shift N` 换一次抽样。8 GB 显卡还要给桌面程序留显存，批大小别调大（中文默认 8，克隆默认 4）：一批音频总时长太长会占满显存，表现是卡住不动而不是报错。
+
+## 从 Ren’Py 台词生成角色配音
+
+Claude 立绘演示使用 v100 的中文参考音频。台词和音频路径以 `game/claude_sprite_demo.rpy` 为准，生成工具读取紧跟在每条 `voice` 语句之后的角色对白，旁白无需加 `voice`。使用候选库生成时所用的 Qwen3-TTS Base 和本地参考 WAV：
+
+```powershell
+$python = '.\tools\cosyvoice\.runtime\voice-design\venv\Scripts\python.exe'
+& $python .\tools\cosyvoice\render_renpy_voice.py .\game\claude_sprite_demo.rpy --voice-id v100
+```
+
+默认跳过已有音频。修改台词后，可加 `--force --only 05_invitation` 重录对应的一条，用 `--seed` 换一个生成版本。游戏只需要脚本里引用的 OGG 文件。

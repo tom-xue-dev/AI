@@ -139,7 +139,15 @@ define config.save_directory = "AI-1796817262"
 ##
 ## 在任务栏或 Dock 上显示的图标。
 
-define config.window_icon = "gui/window_icon.png"
+init python hide:
+    import random
+
+    config.window_icon = random.choice((
+        "gui/launch-icons/deepseek.png",
+        "gui/launch-icons/claude.png",
+        "gui/launch-icons/gpt.png",
+        "gui/launch-icons/gemini.png",
+    ))
 
 
 ## 构建配置 ########################################################################

@@ -1,68 +1,86 @@
-# 表情图块的坐标以 1024 × 1536 的原始立绘为准。
-define claude_sprite_canvas = (1024, 1536)
-define claude_expression_origin = (431, 94)
-define claude_half_body_canvas = (1254, 1254)
-define claude_half_body_expression_origin = (514, 164)
+define claude_full_body_sprite_poses = (('idle', '默认站姿'), ('wave', '挥手'), ('clasped', '双手交叠'), ('offer_book', '递书'))
+define claude_full_body_sprite_expressions = (('neutral', '中性'), ('smile', '闭眼微笑'), ('surprised', '惊讶'), ('shy', '害羞'))
 
-# 与 script.rpy 的校服立绘一样，画面内高约 970 像素并贴底。
-transform claude_hd_portrait:
-    zoom (970.0 / claude_half_body_canvas[1])
+define claude_demo_zoom = 970.0 / 1536
+
+transform claude_full_body_sprite_fit:
+    zoom claude_demo_zoom
     xalign 0.5
     yalign 1.0
 
-define claude_sprite_poses = (
-    ("idle", "默认站姿"),
-    ("wave", "挥手"),
-    ("clasped", "双手交叠"),
-    ("adjust_hair", "整理头发"),
-)
+transform claude_demo_entrance:
+    claude_full_body_sprite_fit
+    xoffset 36
+    alpha 0.0
+    easeout 0.24 xoffset 0 alpha 1.0
 
-define claude_sprite_expressions = (
-    ("neutral", "中性"),
-    ("smile", "闭眼微笑"),
-    ("surprised", "惊讶"),
-    ("shy", "害羞"),
-    ("sad", "难过"),
-    ("determined", "坚定"),
-)
+transform claude_demo_invitation_camera:
+    xalign 0.5
+    yalign 0.36
+    zoom 1.23
 
 init python:
-    def claude_sprite(pose="idle", expression="neutral"):
-        return Composite(
-            claude_sprite_canvas,
-            (0, 0), "images/Claude/body/{}.png".format(pose),
-            claude_expression_origin, "images/Claude/expression/{}.png".format(expression),
-        )
-
-    def claude_half_body_sprite(pose="idle", expression="neutral"):
-        master = "images/Claude/half_body/body/idle.png"
+    def claude_full_body_sprite(pose="idle", expression="neutral"):
+        root = "images/Claude/full_body"
+        master = root + "/body/idle.png"
         layers = [(0, 0), master]
-
         if pose != "idle":
-            action = "images/Claude/half_body/action/{}".format(pose)
-            # 手臂移开时，先用保留遮罩裁去母版的旧像素，再叠上重画区域。
+            action = root + "/action/" + pose
             layers = [(0, 0), AlphaMask(master, action + "_keep.png"), (0, 0), action + ".png"]
-
         return Composite(
-            claude_half_body_canvas,
+            (1024, 1536),
             *layers,
-            claude_half_body_expression_origin, "images/Claude/half_body/expression/{}.png".format(expression),
+            (450, 106), root + "/expression/" + expression + ".png",
         )
 
+image claude_demo_backdrop = Solid("#302821")
 
 label claude_sprite_demo:
-    scene bg classroom
+    if renpy.loadable("images/classroom.png"):
+        scene bg classroom
+    else:
+        scene claude_demo_backdrop
 
-    show expression claude_half_body_sprite("wave", "smile") as claude_demo at claude_hd_portrait
-    c "你好，我是 Claude。欢迎来参观我们的校园。"
+    play music "audio/music/book_exchange.ogg" loop fadein 1.0 volume 0.17
+    show expression claude_full_body_sprite("wave", "smile") as claude_demo at claude_demo_entrance
+    pause 0.24
+    voice "audio/voice/claude/v100/01_saved_book.ogg"
+    c "这边。旧书交换会快结束了，我给你留了一本故事集。"
 
-    show expression claude_half_body_sprite("clasped", "surprised") as claude_demo at claude_hd_portrait
-    c "咦，你已经来过这里了吗？"
+    show expression claude_full_body_sprite("offer_book", "neutral") as claude_demo at claude_full_body_sprite_fit
+    with Dissolve(0.16)
+    voice "audio/voice/claude/v100/02_bookmark.ogg"
+    c "你先翻到第七页吧。我把书签放在那里了。"
 
-    show expression claude_half_body_sprite("adjust_hair", "shy") as claude_demo at claude_hd_portrait
-    c "那……要不要一起去看看教室？"
+    show expression claude_full_body_sprite("idle", "neutral") as claude_demo at claude_full_body_sprite_fit
+    with Dissolve(0.16)
+    "你接过书，翻到第七页。夹着的是一片压平的菊花花瓣。你想，要是明天也能和她一起读就好了。"
 
+    "一张借阅卡从书页间滑了出来。{nw=0.3}"
+    show expression claude_full_body_sprite("idle", "surprised") as claude_demo at claude_full_body_sprite_fit
+    with Dissolve(0.12)
+    extend " Claude 看清卡上的字，忽然睁大了眼。"
+
+    voice "audio/voice/claude/v100/03_new_entry.ogg"
+    c "咦？借阅卡上怎么多了一行字？"
+
+    "她把卡片转过来给你看。墨迹还没干，上面写着「明天下午，两人共读」。"
+
+    show expression claude_full_body_sprite("idle", "neutral") as claude_demo at claude_full_body_sprite_fit
+    voice "audio/voice/claude/v100/04_blank_time.ogg"
+    c "我刚才只写了你的名字。约见的时间，我明明还没填。"
+
+    camera at claude_demo_invitation_camera
+    show expression claude_full_body_sprite("clasped", "shy") as claude_demo at claude_full_body_sprite_fit
+    with Dissolve(0.18)
+    pause 0.35
+    show expression claude_full_body_sprite("clasped", "neutral") as claude_demo at claude_full_body_sprite_fit
+    voice "audio/voice/claude/v100/05_invitation.ogg"
+    c "不过，既然是明天下午，你愿意和我一起读吗？"
+
+    stop music fadeout 0.75
     hide claude_demo
+    camera
     call screen claude_sprite_picker
     return
 
@@ -78,7 +96,7 @@ screen claude_sprite_picker():
         xpos 720
         xsize 1200
         ysize config.screen_height
-        add claude_half_body_sprite(pose, expression) at claude_hd_portrait
+        add claude_full_body_sprite(pose, expression) at claude_full_body_sprite_fit
 
     frame:
         xpos 64
@@ -94,16 +112,16 @@ screen claude_sprite_picker():
             text "动作"
             grid 2 2:
                 spacing 8
-                for pose_id, title in claude_sprite_poses:
+                for pose_id, title in claude_full_body_sprite_poses:
                     textbutton title:
                         style "claude_demo_button"
                         action SetScreenVariable("pose", pose_id)
                         selected pose == pose_id
 
             text "表情"
-            grid 2 3:
+            grid 2 2:
                 spacing 8
-                for expression_id, title in claude_sprite_expressions:
+                for expression_id, title in claude_full_body_sprite_expressions:
                     textbutton title:
                         style "claude_demo_button"
                         action SetScreenVariable("expression", expression_id)

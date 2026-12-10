@@ -1,0 +1,3 @@
+interface:
+  display_name: "Galgame Sprite Production"
+  short_description: "Create layered sprites and Renpy previews from references"

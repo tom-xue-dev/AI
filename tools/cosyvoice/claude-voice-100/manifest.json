@@ -1,0 +1,3209 @@
+{
+ "script": {
+  "zh": "你好，我叫Claude，今天就让我来带你参观校园。",
+  "ja": "こんにちは、私はクロードといいます。今日は私が学校をご案内しますね。",
+  "en": "Hello, my name is Claude. Today, let me show you around the campus."
+ },
+ "voices": {
+  "v001": {
+   "id": "v001",
+   "group": "A",
+   "group_name": "书卷学院系",
+   "label": "文学少女",
+   "code": "A01",
+   "description": "文静的少女，音区中等，声音清透偏柔，吐字轻而清楚，语速平稳，含蓄。",
+   "seed": 1001,
+   "clips": {
+    "zh": {
+     "seconds": 4.24,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1001,
+     "position": 0
+    },
+    "ja": {
+     "seconds": 6.56,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21001,
+     "position": 0
+    },
+    "en": {
+     "seconds": 4.72,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21001,
+     "position": 0
+    }
+   }
+  },
+  "v002": {
+   "id": "v002",
+   "group": "A",
+   "group_name": "书卷学院系",
+   "label": "图书委员",
+   "code": "A02",
+   "description": "沉静的少女，音区中等偏低，声音干净温润，咬字认真，语速偏慢，克制。",
+   "seed": 1002,
+   "clips": {
+    "zh": {
+     "seconds": 5.07,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1001,
+     "position": 1
+    },
+    "ja": {
+     "seconds": 5.77,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21001,
+     "position": 1
+    },
+    "en": {
+     "seconds": 4.16,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21001,
+     "position": 1
+    }
+   }
+  },
+  "v003": {
+   "id": "v003",
+   "group": "A",
+   "group_name": "书卷学院系",
+   "label": "优等生",
+   "code": "A03",
+   "description": "认真的优等生少女，音区中高，声音清亮端正，咬字清楚，语速适中，一丝不苟。",
+   "seed": 1003,
+   "clips": {
+    "zh": {
+     "seconds": 4.16,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1001,
+     "position": 2
+    },
+    "ja": {
+     "seconds": 5.52,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21001,
+     "position": 2
+    },
+    "en": {
+     "seconds": 4.44,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21001,
+     "position": 2
+    }
+   }
+  },
+  "v004": {
+   "id": "v004",
+   "group": "A",
+   "group_name": "书卷学院系",
+   "label": "转学生",
+   "code": "A04",
+   "description": "腼腆的转学生少女，音区中高，声音轻而细，带一点紧张，语速偏慢，尾音轻轻收住。",
+   "seed": 1004,
+   "clips": {
+    "zh": {
+     "seconds": 4.0,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1001,
+     "position": 3
+    },
+    "ja": {
+     "seconds": 6.51,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21001,
+     "position": 3
+    },
+    "en": {
+     "seconds": 5.21,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21001,
+     "position": 3
+    }
+   }
+  },
+  "v005": {
+   "id": "v005",
+   "group": "A",
+   "group_name": "书卷学院系",
+   "label": "学生会书记",
+   "code": "A05",
+   "description": "干练的少女，音区中等，声音清晰利落，语速适中偏快，条理分明。",
+   "seed": 1005,
+   "clips": {
+    "zh": {
+     "seconds": 3.68,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1001,
+     "position": 4
+    },
+    "ja": {
+     "seconds": 6.05,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21005,
+     "position": 0
+    },
+    "en": {
+     "seconds": 4.8,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21005,
+     "position": 0
+    }
+   }
+  },
+  "v006": {
+   "id": "v006",
+   "group": "A",
+   "group_name": "书卷学院系",
+   "label": "学生会长",
+   "code": "A06",
+   "description": "沉稳有威信的少女，音区中低，声音端庄，语速平稳，语气从容而有分量。",
+   "seed": 1006,
+   "clips": {
+    "zh": {
+     "seconds": 4.96,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1001,
+     "position": 5
+    },
+    "ja": {
+     "seconds": 6.73,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21005,
+     "position": 1
+    },
+    "en": {
+     "seconds": 4.67,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21005,
+     "position": 1
+    }
+   }
+  },
+  "v007": {
+   "id": "v007",
+   "group": "A",
+   "group_name": "书卷学院系",
+   "label": "古典文学社",
+   "code": "A07",
+   "description": "温婉的少女，音区中等，声音柔和带一点古典气质，语速偏慢，吐字圆润。",
+   "seed": 1007,
+   "clips": {
+    "zh": {
+     "seconds": 4.64,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1001,
+     "position": 6
+    },
+    "ja": {
+     "seconds": 6.28,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21005,
+     "position": 2
+    },
+    "en": {
+     "seconds": 3.84,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21005,
+     "position": 2
+    }
+   }
+  },
+  "v008": {
+   "id": "v008",
+   "group": "A",
+   "group_name": "书卷学院系",
+   "label": "天文社",
+   "code": "A08",
+   "description": "安静又带好奇的少女，音区中高，声音轻盈，说话时带着一点憧憬，语速适中。",
+   "seed": 1008,
+   "clips": {
+    "zh": {
+     "seconds": 4.4,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1001,
+     "position": 7
+    },
+    "ja": {
+     "seconds": 5.68,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21005,
+     "position": 3
+    },
+    "en": {
+     "seconds": 5.1,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21005,
+     "position": 3
+    }
+   }
+  },
+  "v009": {
+   "id": "v009",
+   "group": "A",
+   "group_name": "书卷学院系",
+   "label": "茶道社",
+   "code": "A09",
+   "description": "端庄娴静的少女，音区中低，声音柔润，语速偏慢，礼貌周全。",
+   "seed": 1009,
+   "clips": {
+    "zh": {
+     "seconds": 4.64,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1009,
+     "position": 0
+    },
+    "ja": {
+     "seconds": 6.19,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21009,
+     "position": 0
+    },
+    "en": {
+     "seconds": 4.72,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21009,
+     "position": 0
+    }
+   }
+  },
+  "v010": {
+   "id": "v010",
+   "group": "A",
+   "group_name": "书卷学院系",
+   "label": "广播站",
+   "code": "A10",
+   "description": "吐字标准的少女，音区中等，声音清澈圆润，像校园广播的播音员，语速平稳。",
+   "seed": 1010,
+   "clips": {
+    "zh": {
+     "seconds": 4.24,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1009,
+     "position": 1
+    },
+    "ja": {
+     "seconds": 6.13,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21009,
+     "position": 1
+    },
+    "en": {
+     "seconds": 4.91,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21009,
+     "position": 1
+    }
+   }
+  },
+  "v011": {
+   "id": "v011",
+   "group": "B",
+   "group_name": "知性姐姐系",
+   "label": "温柔学姐",
+   "code": "B01",
+   "description": "温柔的成熟大姐姐，音区中低，气声多，像在耳边轻声说话，语速偏慢。",
+   "seed": 1011,
+   "clips": {
+    "zh": {
+     "seconds": 5.29,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1009,
+     "position": 2
+    },
+    "ja": {
+     "seconds": 7.36,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21009,
+     "position": 2
+    },
+    "en": {
+     "seconds": 5.8,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21009,
+     "position": 2
+    }
+   }
+  },
+  "v012": {
+   "id": "v012",
+   "group": "B",
+   "group_name": "知性姐姐系",
+   "label": "女教师",
+   "code": "B02",
+   "description": "成熟知性的女教师，音区中低，声音温暖而克制，语速平稳，从容。",
+   "seed": 1012,
+   "clips": {
+    "zh": {
+     "seconds": 4.72,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1009,
+     "position": 3
+    },
+    "ja": {
+     "seconds": 7.07,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21009,
+     "position": 3
+    },
+    "en": {
+     "seconds": 4.96,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21009,
+     "position": 3
+    }
+   }
+  },
+  "v013": {
+   "id": "v013",
+   "group": "B",
+   "group_name": "知性姐姐系",
+   "label": "校医姐姐",
+   "code": "B03",
+   "description": "温和的校医姐姐，音区中低，声音柔软让人安心，语速偏慢，像在安抚人。",
+   "seed": 1013,
+   "clips": {
+    "zh": {
+     "seconds": 4.8,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1009,
+     "position": 4
+    },
+    "ja": {
+     "seconds": 6.67,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21013,
+     "position": 0
+    },
+    "en": {
+     "seconds": 4.8,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21013,
+     "position": 0
+    }
+   }
+  },
+  "v014": {
+   "id": "v014",
+   "group": "B",
+   "group_name": "知性姐姐系",
+   "label": "年轻研究员",
+   "code": "B04",
+   "description": "冷静理智的年轻女研究员，音区中等偏低，声音干净，吐字精确，语速适中。",
+   "seed": 1014,
+   "clips": {
+    "zh": {
+     "seconds": 3.84,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1009,
+     "position": 5
+    },
+    "ja": {
+     "seconds": 5.65,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21013,
+     "position": 1
+    },
+    "en": {
+     "seconds": 3.76,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21013,
+     "position": 1
+    }
+   }
+  },
+  "v015": {
+   "id": "v015",
+   "group": "B",
+   "group_name": "知性姐姐系",
+   "label": "咖啡店姐姐",
+   "code": "B05",
+   "description": "慵懒温柔的成熟女声，音区中低，嗓音松弛，带一点笑意，语速偏慢。",
+   "seed": 1015,
+   "clips": {
+    "zh": {
+     "seconds": 5.44,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1009,
+     "position": 6
+    },
+    "ja": {
+     "seconds": 6.89,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21013,
+     "position": 2
+    },
+    "en": {
+     "seconds": 5.28,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21013,
+     "position": 2
+    }
+   }
+  },
+  "v016": {
+   "id": "v016",
+   "group": "B",
+   "group_name": "知性姐姐系",
+   "label": "图书馆司书",
+   "code": "B06",
+   "description": "安静的成熟女声，音区偏低，声音沉稳平和，像图书馆的司书，语速偏慢。",
+   "seed": 1016,
+   "clips": {
+    "zh": {
+     "seconds": 4.64,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1009,
+     "position": 7
+    },
+    "ja": {
+     "seconds": 5.92,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21013,
+     "position": 3
+    },
+    "en": {
+     "seconds": 5.04,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21013,
+     "position": 3
+    }
+   }
+  },
+  "v017": {
+   "id": "v017",
+   "group": "B",
+   "group_name": "知性姐姐系",
+   "label": "旅行作家",
+   "code": "B07",
+   "description": "爽朗又知性的成熟女声，音区中等，声音温暖明亮，语速适中，亲切。",
+   "seed": 1017,
+   "clips": {
+    "zh": {
+     "seconds": 3.36,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1017,
+     "position": 0
+    },
+    "ja": {
+     "seconds": 5.5,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21017,
+     "position": 0
+    },
+    "en": {
+     "seconds": 4.25,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21017,
+     "position": 0
+    }
+   }
+  },
+  "v018": {
+   "id": "v018",
+   "group": "B",
+   "group_name": "知性姐姐系",
+   "label": "可靠大姐姐",
+   "code": "B08",
+   "description": "沉稳可靠的大姐姐，音区中低，声音厚实温暖，语速平稳，让人安心。",
+   "seed": 1018,
+   "clips": {
+    "zh": {
+     "seconds": 4.16,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1017,
+     "position": 1
+    },
+    "ja": {
+     "seconds": 6.0,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21017,
+     "position": 1
+    },
+    "en": {
+     "seconds": 5.04,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21017,
+     "position": 1
+    }
+   }
+  },
+  "v019": {
+   "id": "v019",
+   "group": "B",
+   "group_name": "知性姐姐系",
+   "label": "画廊策展人",
+   "code": "B09",
+   "description": "优雅从容的成熟女声，音区中等偏低，声音圆润，吐字讲究，语速偏慢。",
+   "seed": 1019,
+   "clips": {
+    "zh": {
+     "seconds": 5.13,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1017,
+     "position": 2
+    },
+    "ja": {
+     "seconds": 7.67,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21017,
+     "position": 2
+    },
+    "en": {
+     "seconds": 4.08,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21017,
+     "position": 2
+    }
+   }
+  },
+  "v020": {
+   "id": "v020",
+   "group": "B",
+   "group_name": "知性姐姐系",
+   "label": "专业助手",
+   "code": "B10",
+   "description": "可靠的专业女性助手，音区中等，声音清晰平稳，亲切而不刻意，语速适中。",
+   "seed": 1020,
+   "clips": {
+    "zh": {
+     "seconds": 4.08,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1017,
+     "position": 3
+    },
+    "ja": {
+     "seconds": 6.62,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21017,
+     "position": 3
+    },
+    "en": {
+     "seconds": 3.52,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21017,
+     "position": 3
+    }
+   }
+  },
+  "v021": {
+   "id": "v021",
+   "group": "C",
+   "group_name": "元气活力系",
+   "label": "运动社",
+   "code": "C01",
+   "description": "元气十足的运动系少女，音区偏高，声音明亮有力，语速快，笑意明显。",
+   "seed": 1021,
+   "clips": {
+    "zh": {
+     "seconds": 3.76,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1017,
+     "position": 4
+    },
+    "ja": {
+     "seconds": 6.08,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21021,
+     "position": 0
+    },
+    "en": {
+     "seconds": 3.84,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21021,
+     "position": 0
+    }
+   }
+  },
+  "v022": {
+   "id": "v022",
+   "group": "C",
+   "group_name": "元气活力系",
+   "label": "啦啦队",
+   "code": "C02",
+   "description": "热情洋溢的少女，音区偏高，声音清脆响亮，语调起伏大，充满活力。",
+   "seed": 1022,
+   "clips": {
+    "zh": {
+     "seconds": 3.68,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1017,
+     "position": 5
+    },
+    "ja": {
+     "seconds": 5.86,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21021,
+     "position": 1
+    },
+    "en": {
+     "seconds": 5.12,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21021,
+     "position": 1
+    }
+   }
+  },
+  "v023": {
+   "id": "v023",
+   "group": "C",
+   "group_name": "元气活力系",
+   "label": "新闻部",
+   "code": "C03",
+   "description": "干劲十足的少女，音区中高，声音明快，吐字清晰，语速偏快，像在做现场报道。",
+   "seed": 1023,
+   "clips": {
+    "zh": {
+     "seconds": 3.28,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 501023,
+     "position": 0
+    },
+    "ja": {
+     "seconds": 5.28,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21021,
+     "position": 2
+    },
+    "en": {
+     "seconds": 4.16,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21021,
+     "position": 2
+    }
+   }
+  },
+  "v024": {
+   "id": "v024",
+   "group": "C",
+   "group_name": "元气活力系",
+   "label": "迎新向导",
+   "code": "C04",
+   "description": "开朗的迎新向导少女，音区中高，声音清亮，亲切热情，语速轻快。",
+   "seed": 1024,
+   "clips": {
+    "zh": {
+     "seconds": 3.6,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1017,
+     "position": 7
+    },
+    "ja": {
+     "seconds": 5.76,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21021,
+     "position": 3
+    },
+    "en": {
+     "seconds": 3.6,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21021,
+     "position": 3
+    }
+   }
+  },
+  "v025": {
+   "id": "v025",
+   "group": "C",
+   "group_name": "元气活力系",
+   "label": "篮球部",
+   "code": "C05",
+   "description": "爽朗的帅气少女，音区中等，声音有力干脆，语速快，带笑。",
+   "seed": 1025,
+   "clips": {
+    "zh": {
+     "seconds": 3.6,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1025,
+     "position": 0
+    },
+    "ja": {
+     "seconds": 6.09,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21025,
+     "position": 0
+    },
+    "en": {
+     "seconds": 4.09,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21025,
+     "position": 0
+    }
+   }
+  },
+  "v026": {
+   "id": "v026",
+   "group": "C",
+   "group_name": "元气活力系",
+   "label": "乐天派",
+   "code": "C06",
+   "description": "乐天的少女，音区偏高，声音轻快跳跃，笑意藏在话里，语速偏快。",
+   "seed": 1026,
+   "clips": {
+    "zh": {
+     "seconds": 3.98,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 501023,
+     "position": 1
+    },
+    "ja": {
+     "seconds": 5.85,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21025,
+     "position": 1
+    },
+    "en": {
+     "seconds": 4.4,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21025,
+     "position": 1
+    }
+   }
+  },
+  "v027": {
+   "id": "v027",
+   "group": "C",
+   "group_name": "元气活力系",
+   "label": "冒险家",
+   "code": "C07",
+   "description": "好奇心旺盛的少女，音区中高，声音明亮，语气兴奋，语速偏快。",
+   "seed": 1027,
+   "clips": {
+    "zh": {
+     "seconds": 3.84,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1025,
+     "position": 2
+    },
+    "ja": {
+     "seconds": 5.61,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21025,
+     "position": 2
+    },
+    "en": {
+     "seconds": 4.24,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21025,
+     "position": 2
+    }
+   }
+  },
+  "v028": {
+   "id": "v028",
+   "group": "C",
+   "group_name": "元气活力系",
+   "label": "元气后辈",
+   "code": "C08",
+   "description": "精神饱满的学妹，音区偏高，声音清脆，语气积极，认真又有点莽撞。",
+   "seed": 1028,
+   "clips": {
+    "zh": {
+     "seconds": 3.92,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1025,
+     "position": 3
+    },
+    "ja": {
+     "seconds": 5.88,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21025,
+     "position": 3
+    },
+    "en": {
+     "seconds": 3.92,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21025,
+     "position": 3
+    }
+   }
+  },
+  "v029": {
+   "id": "v029",
+   "group": "C",
+   "group_name": "元气活力系",
+   "label": "社团部长",
+   "code": "C09",
+   "description": "充满干劲的社团部长少女，音区中等，声音响亮坚定，语速适中偏快。",
+   "seed": 1029,
+   "clips": {
+    "zh": {
+     "seconds": 3.2,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1025,
+     "position": 4
+    },
+    "ja": {
+     "seconds": 5.33,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21029,
+     "position": 0
+    },
+    "en": {
+     "seconds": 3.6,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21029,
+     "position": 0
+    }
+   }
+  },
+  "v030": {
+   "id": "v030",
+   "group": "C",
+   "group_name": "元气活力系",
+   "label": "清晨晨练",
+   "code": "C10",
+   "description": "清爽活泼的少女，音区中高，声音干净明亮，像清晨的空气，语速轻快。",
+   "seed": 1030,
+   "clips": {
+    "zh": {
+     "seconds": 3.84,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1025,
+     "position": 5
+    },
+    "ja": {
+     "seconds": 5.84,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21029,
+     "position": 1
+    },
+    "en": {
+     "seconds": 4.48,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21029,
+     "position": 1
+    }
+   }
+  },
+  "v031": {
+   "id": "v031",
+   "group": "D",
+   "group_name": "甜美偶像系",
+   "label": "偶像",
+   "code": "D01",
+   "description": "甜美的偶像音少女，音区偏高，声音闪亮，带着笑意，语调起伏大。",
+   "seed": 1031,
+   "clips": {
+    "zh": {
+     "seconds": 3.76,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 501023,
+     "position": 2
+    },
+    "ja": {
+     "seconds": 5.84,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21029,
+     "position": 2
+    },
+    "en": {
+     "seconds": 4.64,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21029,
+     "position": 2
+    }
+   }
+  },
+  "v032": {
+   "id": "v032",
+   "group": "D",
+   "group_name": "甜美偶像系",
+   "label": "直播主播",
+   "code": "D02",
+   "description": "甜美亲切的少女，音区中高，声音圆润清甜，像直播间的主播，语速适中。",
+   "seed": 1032,
+   "clips": {
+    "zh": {
+     "seconds": 4.96,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1025,
+     "position": 7
+    },
+    "ja": {
+     "seconds": 6.02,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21029,
+     "position": 3
+    },
+    "en": {
+     "seconds": 5.28,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21029,
+     "position": 3
+    }
+   }
+  },
+  "v033": {
+   "id": "v033",
+   "group": "D",
+   "group_name": "甜美偶像系",
+   "label": "软萌少女",
+   "code": "D03",
+   "description": "软萌的少女，音区偏高，声音甜软，语速偏慢，带一点撒娇。",
+   "seed": 1033,
+   "clips": {
+    "zh": {
+     "seconds": 4.67,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1033,
+     "position": 0
+    },
+    "ja": {
+     "seconds": 5.8,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21033,
+     "position": 0
+    },
+    "en": {
+     "seconds": 4.88,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21033,
+     "position": 0
+    }
+   }
+  },
+  "v034": {
+   "id": "v034",
+   "group": "D",
+   "group_name": "甜美偶像系",
+   "label": "幼态少女",
+   "code": "D04",
+   "description": "稚嫩的幼态少女，音区很高，声音软糯奶气，语速偏慢。",
+   "seed": 1034,
+   "clips": {
+    "zh": {
+     "seconds": 5.44,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1033,
+     "position": 1
+    },
+    "ja": {
+     "seconds": 6.15,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21033,
+     "position": 1
+    },
+    "en": {
+     "seconds": 4.96,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21033,
+     "position": 1
+    }
+   }
+  },
+  "v035": {
+   "id": "v035",
+   "group": "D",
+   "group_name": "甜美偶像系",
+   "label": "银铃",
+   "code": "D05",
+   "description": "闪亮甜美的少女，音区很高，声音清脆如铃，语气欢快。",
+   "seed": 1035,
+   "clips": {
+    "zh": {
+     "seconds": 4.32,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 501023,
+     "position": 3
+    },
+    "ja": {
+     "seconds": 6.18,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21033,
+     "position": 2
+    },
+    "en": {
+     "seconds": 5.19,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21033,
+     "position": 2
+    }
+   }
+  },
+  "v036": {
+   "id": "v036",
+   "group": "D",
+   "group_name": "甜美偶像系",
+   "label": "蜜糖",
+   "code": "D06",
+   "description": "温柔甜蜜的少女，音区中高，声音绵软清甜，语速偏慢，像在耳边撒娇。",
+   "seed": 1036,
+   "clips": {
+    "zh": {
+     "seconds": 5.66,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1033,
+     "position": 3
+    },
+    "ja": {
+     "seconds": 6.61,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21033,
+     "position": 3
+    },
+    "en": {
+     "seconds": 5.81,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21033,
+     "position": 3
+    }
+   }
+  },
+  "v037": {
+   "id": "v037",
+   "group": "D",
+   "group_name": "甜美偶像系",
+   "label": "魔法少女",
+   "code": "D07",
+   "description": "充满希望的魔法少女，音区偏高，声音明亮纯净，语气坚定而可爱。",
+   "seed": 1037,
+   "clips": {
+    "zh": {
+     "seconds": 4.32,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1033,
+     "position": 4
+    },
+    "ja": {
+     "seconds": 6.34,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21037,
+     "position": 0
+    },
+    "en": {
+     "seconds": 4.64,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21037,
+     "position": 0
+    }
+   }
+  },
+  "v038": {
+   "id": "v038",
+   "group": "D",
+   "group_name": "甜美偶像系",
+   "label": "练习生",
+   "code": "D08",
+   "description": "努力的偶像练习生少女，音区中高，声音甜而有力，语速适中偏快，元气里带一点青涩。",
+   "seed": 1038,
+   "clips": {
+    "zh": {
+     "seconds": 3.84,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1033,
+     "position": 5
+    },
+    "ja": {
+     "seconds": 6.23,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21037,
+     "position": 1
+    },
+    "en": {
+     "seconds": 3.92,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21037,
+     "position": 1
+    }
+   }
+  },
+  "v039": {
+   "id": "v039",
+   "group": "D",
+   "group_name": "甜美偶像系",
+   "label": "甜点师",
+   "code": "D09",
+   "description": "甜美治愈的少女，音区中高，声音柔软轻盈，语速平稳，带笑意。",
+   "seed": 1039,
+   "clips": {
+    "zh": {
+     "seconds": 4.16,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1033,
+     "position": 6
+    },
+    "ja": {
+     "seconds": 6.25,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21037,
+     "position": 2
+    },
+    "en": {
+     "seconds": 4.64,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21037,
+     "position": 2
+    }
+   }
+  },
+  "v040": {
+   "id": "v040",
+   "group": "D",
+   "group_name": "甜美偶像系",
+   "label": "小天使",
+   "code": "D10",
+   "description": "天真的少女，音区偏高，声音纯净柔软，语气单纯，语速适中。",
+   "seed": 1040,
+   "clips": {
+    "zh": {
+     "seconds": 4.08,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 501023,
+     "position": 4
+    },
+    "ja": {
+     "seconds": 5.97,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21037,
+     "position": 3
+    },
+    "en": {
+     "seconds": 4.62,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21037,
+     "position": 3
+    }
+   }
+  },
+  "v041": {
+   "id": "v041",
+   "group": "E",
+   "group_name": "软糯治愈系",
+   "label": "邻家妹妹",
+   "code": "E01",
+   "description": "温柔的邻家少女，音区中高，声音柔软，语速平稳，亲切自然。",
+   "seed": 1041,
+   "clips": {
+    "zh": {
+     "seconds": 4.16,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1041,
+     "position": 0
+    },
+    "ja": {
+     "seconds": 6.15,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21041,
+     "position": 0
+    },
+    "en": {
+     "seconds": 4.72,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21041,
+     "position": 0
+    }
+   }
+  },
+  "v042": {
+   "id": "v042",
+   "group": "E",
+   "group_name": "软糯治愈系",
+   "label": "病弱少女",
+   "code": "E02",
+   "description": "病弱纤细的少女，声音很轻，气声明显，音区中高，语速偏慢。",
+   "seed": 1042,
+   "clips": {
+    "zh": {
+     "seconds": 5.04,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1041,
+     "position": 1
+    },
+    "ja": {
+     "seconds": 6.79,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21041,
+     "position": 1
+    },
+    "en": {
+     "seconds": 5.52,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21041,
+     "position": 1
+    }
+   }
+  },
+  "v043": {
+   "id": "v043",
+   "group": "E",
+   "group_name": "软糯治愈系",
+   "label": "困倦学妹",
+   "code": "E03",
+   "description": "懒散困倦的学妹，声音含糊软绵，音区中等，语速偏慢，像刚睡醒。",
+   "seed": 1043,
+   "clips": {
+    "zh": {
+     "seconds": 8.3,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1041,
+     "position": 2
+    },
+    "ja": {
+     "seconds": 6.76,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21041,
+     "position": 2
+    },
+    "en": {
+     "seconds": 4.95,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21041,
+     "position": 2
+    }
+   }
+  },
+  "v044": {
+   "id": "v044",
+   "group": "E",
+   "group_name": "软糯治愈系",
+   "label": "耳语",
+   "code": "E04",
+   "description": "轻声细语的少女，音区中等，气声很多，像在耳边说悄悄话。",
+   "seed": 1044,
+   "clips": {
+    "zh": {
+     "seconds": 4.64,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 501044,
+     "position": 0
+    },
+    "ja": {
+     "seconds": 6.02,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21041,
+     "position": 3
+    },
+    "en": {
+     "seconds": 4.0,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21041,
+     "position": 3
+    }
+   }
+  },
+  "v045": {
+   "id": "v045",
+   "group": "E",
+   "group_name": "软糯治愈系",
+   "label": "治愈系",
+   "code": "E05",
+   "description": "治愈的少女，音区中等偏高，声音温暖柔和，语速平稳，让人放松。",
+   "seed": 1045,
+   "clips": {
+    "zh": {
+     "seconds": 3.52,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1041,
+     "position": 4
+    },
+    "ja": {
+     "seconds": 5.98,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21045,
+     "position": 0
+    },
+    "en": {
+     "seconds": 4.4,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21045,
+     "position": 0
+    }
+   }
+  },
+  "v046": {
+   "id": "v046",
+   "group": "E",
+   "group_name": "软糯治愈系",
+   "label": "天然呆",
+   "code": "E06",
+   "description": "迷糊的少女，音区中高，声音软绵，语速偏慢，带一点天然呆。",
+   "seed": 1046,
+   "clips": {
+    "zh": {
+     "seconds": 5.76,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1041,
+     "position": 5
+    },
+    "ja": {
+     "seconds": 6.19,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21045,
+     "position": 1
+    },
+    "en": {
+     "seconds": 6.17,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21045,
+     "position": 1
+    }
+   }
+  },
+  "v047": {
+   "id": "v047",
+   "group": "E",
+   "group_name": "软糯治愈系",
+   "label": "保健室",
+   "code": "E07",
+   "description": "温柔的保健室少女，音区中等，声音柔软安静，语速偏慢，体贴。",
+   "seed": 1047,
+   "clips": {
+    "zh": {
+     "seconds": 4.56,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1041,
+     "position": 6
+    },
+    "ja": {
+     "seconds": 5.79,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21045,
+     "position": 2
+    },
+    "en": {
+     "seconds": 4.08,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21045,
+     "position": 2
+    }
+   }
+  },
+  "v048": {
+   "id": "v048",
+   "group": "E",
+   "group_name": "软糯治愈系",
+   "label": "害羞少女",
+   "code": "E08",
+   "description": "害羞的少女，音区中高，声音小而轻，语速偏慢，说话带一点停顿。",
+   "seed": 1048,
+   "clips": {
+    "zh": {
+     "seconds": 5.52,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1041,
+     "position": 7
+    },
+    "ja": {
+     "seconds": 6.26,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21045,
+     "position": 3
+    },
+    "en": {
+     "seconds": 3.92,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21045,
+     "position": 3
+    }
+   }
+  },
+  "v049": {
+   "id": "v049",
+   "group": "E",
+   "group_name": "软糯治愈系",
+   "label": "梦呓",
+   "code": "E09",
+   "description": "温柔梦幻的少女，音区中等，声音轻柔飘忽，语速偏慢。",
+   "seed": 1049,
+   "clips": {
+    "zh": {
+     "seconds": 5.44,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1049,
+     "position": 0
+    },
+    "ja": {
+     "seconds": 6.65,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21049,
+     "position": 0
+    },
+    "en": {
+     "seconds": 5.6,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21049,
+     "position": 0
+    }
+   }
+  },
+  "v050": {
+   "id": "v050",
+   "group": "E",
+   "group_name": "软糯治愈系",
+   "label": "暖阳",
+   "code": "E10",
+   "description": "温暖开朗的少女，音区中高，声音柔和明亮，像春天的阳光，语速适中。",
+   "seed": 1050,
+   "clips": {
+    "zh": {
+     "seconds": 4.0,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1049,
+     "position": 1
+    },
+    "ja": {
+     "seconds": 6.15,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21049,
+     "position": 1
+    },
+    "en": {
+     "seconds": 4.47,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21049,
+     "position": 1
+    }
+   }
+  },
+  "v051": {
+   "id": "v051",
+   "group": "F",
+   "group_name": "清冷高冷系",
+   "label": "清冷少女",
+   "code": "F01",
+   "description": "清冷的少女，音区中等，声音很薄很细，情绪极淡，语速平稳。",
+   "seed": 1051,
+   "clips": {
+    "zh": {
+     "seconds": 4.24,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1049,
+     "position": 2
+    },
+    "ja": {
+     "seconds": 5.77,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21049,
+     "position": 2
+    },
+    "en": {
+     "seconds": 4.08,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21049,
+     "position": 2
+    }
+   }
+  },
+  "v052": {
+   "id": "v052",
+   "group": "F",
+   "group_name": "清冷高冷系",
+   "label": "剑道社",
+   "code": "F02",
+   "description": "凛然的少女，音区中低，声音清澈有力，吐字干脆，语气冷静。",
+   "seed": 1052,
+   "clips": {
+    "zh": {
+     "seconds": 4.08,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1049,
+     "position": 3
+    },
+    "ja": {
+     "seconds": 6.32,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21049,
+     "position": 3
+    },
+    "en": {
+     "seconds": 4.4,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21049,
+     "position": 3
+    }
+   }
+  },
+  "v053": {
+   "id": "v053",
+   "group": "F",
+   "group_name": "清冷高冷系",
+   "label": "冰山",
+   "code": "F03",
+   "description": "冰山般冷淡的少女，音区中低，声音平直克制，几乎没有起伏，语速平稳。",
+   "seed": 1053,
+   "clips": {
+    "zh": {
+     "seconds": 4.24,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1049,
+     "position": 4
+    },
+    "ja": {
+     "seconds": 6.34,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21053,
+     "position": 0
+    },
+    "en": {
+     "seconds": 4.0,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21053,
+     "position": 0
+    }
+   }
+  },
+  "v054": {
+   "id": "v054",
+   "group": "F",
+   "group_name": "清冷高冷系",
+   "label": "寡言",
+   "code": "F04",
+   "description": "寡言的少女，音区中等，声音轻而平，语气淡淡的，语速偏慢。",
+   "seed": 1054,
+   "clips": {
+    "zh": {
+     "seconds": 4.72,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1049,
+     "position": 5
+    },
+    "ja": {
+     "seconds": 6.98,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21053,
+     "position": 1
+    },
+    "en": {
+     "seconds": 4.4,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21053,
+     "position": 1
+    }
+   }
+  },
+  "v055": {
+   "id": "v055",
+   "group": "F",
+   "group_name": "清冷高冷系",
+   "label": "侦探",
+   "code": "F05",
+   "description": "冷静敏锐的少女，音区中等，声音清冷理智，吐字精确，语速适中偏快。",
+   "seed": 1055,
+   "clips": {
+    "zh": {
+     "seconds": 3.92,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1049,
+     "position": 6
+    },
+    "ja": {
+     "seconds": 5.66,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21053,
+     "position": 2
+    },
+    "en": {
+     "seconds": 4.16,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21053,
+     "position": 2
+    }
+   }
+  },
+  "v056": {
+   "id": "v056",
+   "group": "F",
+   "group_name": "清冷高冷系",
+   "label": "月夜",
+   "code": "F06",
+   "description": "清冷梦幻的少女，音区中等，声音澄澈如夜里的月光，语速偏慢。",
+   "seed": 1056,
+   "clips": {
+    "zh": {
+     "seconds": 5.08,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1049,
+     "position": 7
+    },
+    "ja": {
+     "seconds": 6.3,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21053,
+     "position": 3
+    },
+    "en": {
+     "seconds": 5.27,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21053,
+     "position": 3
+    }
+   }
+  },
+  "v057": {
+   "id": "v057",
+   "group": "F",
+   "group_name": "清冷高冷系",
+   "label": "毒舌",
+   "code": "F07",
+   "description": "冷淡又带点毒舌的少女，音区中等，声音清冷，语气略带讽刺，语速适中。",
+   "seed": 1057,
+   "clips": {
+    "zh": {
+     "seconds": 5.6,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1057,
+     "position": 0
+    },
+    "ja": {
+     "seconds": 6.31,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21057,
+     "position": 0
+    },
+    "en": {
+     "seconds": 4.8,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21057,
+     "position": 0
+    }
+   }
+  },
+  "v058": {
+   "id": "v058",
+   "group": "F",
+   "group_name": "清冷高冷系",
+   "label": "冷艳贵族",
+   "code": "F08",
+   "description": "冷艳的少女，音区中低，声音沉静，语气矜持，语速偏慢。",
+   "seed": 1058,
+   "clips": {
+    "zh": {
+     "seconds": 4.32,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1057,
+     "position": 1
+    },
+    "ja": {
+     "seconds": 7.13,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21057,
+     "position": 1
+    },
+    "en": {
+     "seconds": 4.4,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21057,
+     "position": 1
+    }
+   }
+  },
+  "v059": {
+   "id": "v059",
+   "group": "F",
+   "group_name": "清冷高冷系",
+   "label": "沉着助手",
+   "code": "F09",
+   "description": "沉着的少女，音区中等，声音干净平稳，像精密可靠的助手，语速匀速。",
+   "seed": 1059,
+   "clips": {
+    "zh": {
+     "seconds": 4.16,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1057,
+     "position": 2
+    },
+    "ja": {
+     "seconds": 5.72,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21057,
+     "position": 2
+    },
+    "en": {
+     "seconds": 4.5,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21057,
+     "position": 2
+    }
+   }
+  },
+  "v060": {
+   "id": "v060",
+   "group": "F",
+   "group_name": "清冷高冷系",
+   "label": "雪",
+   "code": "F10",
+   "description": "纤细冰凉的少女，音区中高，声音清冷透明，语速偏慢，气息很轻。",
+   "seed": 1060,
+   "clips": {
+    "zh": {
+     "seconds": 4.88,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1057,
+     "position": 3
+    },
+    "ja": {
+     "seconds": 5.76,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21057,
+     "position": 3
+    },
+    "en": {
+     "seconds": 3.92,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21057,
+     "position": 3
+    }
+   }
+  },
+  "v061": {
+   "id": "v061",
+   "group": "G",
+   "group_name": "大小姐傲娇系",
+   "label": "傲娇大小姐",
+   "code": "G01",
+   "description": "傲娇的大小姐，音区中高，声音高傲，吐字清晰有棱角，带一点不耐烦。",
+   "seed": 1061,
+   "clips": {
+    "zh": {
+     "seconds": 4.0,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1057,
+     "position": 4
+    },
+    "ja": {
+     "seconds": 5.58,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21061,
+     "position": 0
+    },
+    "en": {
+     "seconds": 4.4,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21061,
+     "position": 0
+    }
+   }
+  },
+  "v062": {
+   "id": "v062",
+   "group": "G",
+   "group_name": "大小姐傲娇系",
+   "label": "优雅大小姐",
+   "code": "G02",
+   "description": "优雅的大小姐，音区中等，声音端庄圆润，语气从容，语速偏慢。",
+   "seed": 1062,
+   "clips": {
+    "zh": {
+     "seconds": 4.0,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1057,
+     "position": 5
+    },
+    "ja": {
+     "seconds": 5.84,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21061,
+     "position": 1
+    },
+    "en": {
+     "seconds": 4.16,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21061,
+     "position": 1
+    }
+   }
+  },
+  "v063": {
+   "id": "v063",
+   "group": "G",
+   "group_name": "大小姐傲娇系",
+   "label": "高傲自信",
+   "code": "G03",
+   "description": "高傲自信的少女，音区中高，声音响亮，语气强势，语速偏快。",
+   "seed": 1063,
+   "clips": {
+    "zh": {
+     "seconds": 3.52,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1057,
+     "position": 6
+    },
+    "ja": {
+     "seconds": 5.45,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21061,
+     "position": 2
+    },
+    "en": {
+     "seconds": 4.42,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21061,
+     "position": 2
+    }
+   }
+  },
+  "v064": {
+   "id": "v064",
+   "group": "G",
+   "group_name": "大小姐傲娇系",
+   "label": "别扭",
+   "code": "G04",
+   "description": "别扭的少女，音区中高，声音略尖，明明在意却装作不在乎，语速适中偏快。",
+   "seed": 1064,
+   "clips": {
+    "zh": {
+     "seconds": 3.28,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1057,
+     "position": 7
+    },
+    "ja": {
+     "seconds": 5.69,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21061,
+     "position": 3
+    },
+    "en": {
+     "seconds": 3.76,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21061,
+     "position": 3
+    }
+   }
+  },
+  "v065": {
+   "id": "v065",
+   "group": "G",
+   "group_name": "大小姐傲娇系",
+   "label": "嘴硬心软",
+   "code": "G05",
+   "description": "嘴硬心软的少女，音区偏高，声音清脆，语气带刺，语速快。",
+   "seed": 1065,
+   "clips": {
+    "zh": {
+     "seconds": 3.76,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1065,
+     "position": 0
+    },
+    "ja": {
+     "seconds": 5.9,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21065,
+     "position": 0
+    },
+    "en": {
+     "seconds": 5.16,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21065,
+     "position": 0
+    }
+   }
+  },
+  "v066": {
+   "id": "v066",
+   "group": "G",
+   "group_name": "大小姐傲娇系",
+   "label": "千金",
+   "code": "G06",
+   "description": "沉稳的千金少女，音区中低，声音典雅，语气温和而有距离感，语速偏慢。",
+   "seed": 1066,
+   "clips": {
+    "zh": {
+     "seconds": 4.64,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1065,
+     "position": 1
+    },
+    "ja": {
+     "seconds": 6.73,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21065,
+     "position": 1
+    },
+    "en": {
+     "seconds": 4.32,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21065,
+     "position": 1
+    }
+   }
+  },
+  "v067": {
+   "id": "v067",
+   "group": "G",
+   "group_name": "大小姐傲娇系",
+   "label": "女王",
+   "code": "G07",
+   "description": "气场强大的女王气质少女，音区中低，声音有力，语速平稳，不容置疑。",
+   "seed": 1067,
+   "clips": {
+    "zh": {
+     "seconds": 4.24,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1065,
+     "position": 2
+    },
+    "ja": {
+     "seconds": 5.68,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21065,
+     "position": 2
+    },
+    "en": {
+     "seconds": 4.24,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21065,
+     "position": 2
+    }
+   }
+  },
+  "v068": {
+   "id": "v068",
+   "group": "G",
+   "group_name": "大小姐傲娇系",
+   "label": "骄傲公主",
+   "code": "G08",
+   "description": "骄傲的公主少女，音区中高，声音华丽明亮，语气自信，语速适中。",
+   "seed": 1068,
+   "clips": {
+    "zh": {
+     "seconds": 3.68,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1065,
+     "position": 3
+    },
+    "ja": {
+     "seconds": 5.61,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21065,
+     "position": 3
+    },
+    "en": {
+     "seconds": 4.48,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21065,
+     "position": 3
+    }
+   }
+  },
+  "v069": {
+   "id": "v069",
+   "group": "G",
+   "group_name": "大小姐傲娇系",
+   "label": "好胜对手",
+   "code": "G09",
+   "description": "好胜的少女，音区中高，声音清亮，语气不服输，语速偏快。",
+   "seed": 1069,
+   "clips": {
+    "zh": {
+     "seconds": 3.69,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1065,
+     "position": 4
+    },
+    "ja": {
+     "seconds": 5.78,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21069,
+     "position": 0
+    },
+    "en": {
+     "seconds": 4.67,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21069,
+     "position": 0
+    }
+   }
+  },
+  "v070": {
+   "id": "v070",
+   "group": "G",
+   "group_name": "大小姐傲娇系",
+   "label": "小恶魔",
+   "code": "G10",
+   "description": "俏皮的小恶魔少女，音区中高，声音轻快带笑，语气调皮，语速适中偏快。",
+   "seed": 1070,
+   "clips": {
+    "zh": {
+     "seconds": 3.52,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1065,
+     "position": 5
+    },
+    "ja": {
+     "seconds": 5.85,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21069,
+     "position": 1
+    },
+    "en": {
+     "seconds": 4.95,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21069,
+     "position": 1
+    }
+   }
+  },
+  "v071": {
+   "id": "v071",
+   "group": "H",
+   "group_name": "低沉磁性系",
+   "label": "御姐",
+   "code": "H01",
+   "description": "低沉磁性的成熟女声（御姐），音区明显偏低，嗓音厚实而有颗粒感，语速偏慢，慵懒从容。",
+   "seed": 1071,
+   "clips": {
+    "zh": {
+     "seconds": 5.47,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1065,
+     "position": 6
+    },
+    "ja": {
+     "seconds": 5.69,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21069,
+     "position": 2
+    },
+    "en": {
+     "seconds": 3.84,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21069,
+     "position": 2
+    }
+   }
+  },
+  "v072": {
+   "id": "v072",
+   "group": "H",
+   "group_name": "低沉磁性系",
+   "label": "烟嗓",
+   "code": "H02",
+   "description": "沙哑的烟嗓女声，音区偏低，嗓音里带粗粝的气息，说话漫不经心，语速偏慢。",
+   "seed": 1072,
+   "clips": {
+    "zh": {
+     "seconds": 4.6,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1065,
+     "position": 7
+    },
+    "ja": {
+     "seconds": 5.56,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21069,
+     "position": 3
+    },
+    "en": {
+     "seconds": 4.43,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21069,
+     "position": 3
+    }
+   }
+  },
+  "v073": {
+   "id": "v073",
+   "group": "H",
+   "group_name": "低沉磁性系",
+   "label": "干练女警",
+   "code": "H03",
+   "description": "干练的成熟女声，音区偏低，声音沉稳有力，吐字干脆，语速平稳。",
+   "seed": 1073,
+   "clips": {
+    "zh": {
+     "seconds": 4.32,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1073,
+     "position": 0
+    },
+    "ja": {
+     "seconds": 5.75,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21073,
+     "position": 0
+    },
+    "en": {
+     "seconds": 4.0,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21073,
+     "position": 0
+    }
+   }
+  },
+  "v074": {
+   "id": "v074",
+   "group": "H",
+   "group_name": "低沉磁性系",
+   "label": "酒吧老板娘",
+   "code": "H04",
+   "description": "慵懒迷人的成熟女声，音区偏低，嗓音沙哑松弛，语速偏慢。",
+   "seed": 1074,
+   "clips": {
+    "zh": {
+     "seconds": 4.42,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1073,
+     "position": 1
+    },
+    "ja": {
+     "seconds": 6.4,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21073,
+     "position": 1
+    },
+    "en": {
+     "seconds": 3.6,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21073,
+     "position": 1
+    }
+   }
+  },
+  "v075": {
+   "id": "v075",
+   "group": "H",
+   "group_name": "低沉磁性系",
+   "label": "严肃播音",
+   "code": "H05",
+   "description": "专业严肃的女声，音区中低，声音厚实，吐字清晰，语速平稳。",
+   "seed": 1075,
+   "clips": {
+    "zh": {
+     "seconds": 4.24,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1073,
+     "position": 2
+    },
+    "ja": {
+     "seconds": 5.68,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21073,
+     "position": 2
+    },
+    "en": {
+     "seconds": 3.28,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21073,
+     "position": 2
+    }
+   }
+  },
+  "v076": {
+   "id": "v076",
+   "group": "H",
+   "group_name": "低沉磁性系",
+   "label": "神秘魔女",
+   "code": "H06",
+   "description": "神秘的成熟女声，音区偏低，声音低柔带气声，语速偏慢，带笑意。",
+   "seed": 1076,
+   "clips": {
+    "zh": {
+     "seconds": 5.44,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1073,
+     "position": 3
+    },
+    "ja": {
+     "seconds": 6.16,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21073,
+     "position": 3
+    },
+    "en": {
+     "seconds": 4.55,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21073,
+     "position": 3
+    }
+   }
+  },
+  "v077": {
+   "id": "v077",
+   "group": "H",
+   "group_name": "低沉磁性系",
+   "label": "沉稳老师",
+   "code": "H07",
+   "description": "沉着温和的成熟女声，音区偏低，声音温暖厚实，语速平稳。",
+   "seed": 1077,
+   "clips": {
+    "zh": {
+     "seconds": 4.0,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1073,
+     "position": 4
+    },
+    "ja": {
+     "seconds": 6.12,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21077,
+     "position": 0
+    },
+    "en": {
+     "seconds": 4.32,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21077,
+     "position": 0
+    }
+   }
+  },
+  "v078": {
+   "id": "v078",
+   "group": "H",
+   "group_name": "低沉磁性系",
+   "label": "英气女将",
+   "code": "H08",
+   "description": "英气的成熟女声，音区偏低，声音坚定有力，语速适中，不容置疑。",
+   "seed": 1078,
+   "clips": {
+    "zh": {
+     "seconds": 3.6,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1073,
+     "position": 5
+    },
+    "ja": {
+     "seconds": 5.78,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21077,
+     "position": 1
+    },
+    "en": {
+     "seconds": 4.27,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21077,
+     "position": 1
+    }
+   }
+  },
+  "v079": {
+   "id": "v079",
+   "group": "H",
+   "group_name": "低沉磁性系",
+   "label": "深夜电台",
+   "code": "H09",
+   "description": "深夜电台主持的成熟女声，音区偏低，声音柔和沙哑，语速偏慢，亲密。",
+   "seed": 1079,
+   "clips": {
+    "zh": {
+     "seconds": 5.04,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1073,
+     "position": 6
+    },
+    "ja": {
+     "seconds": 6.45,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21077,
+     "position": 2
+    },
+    "en": {
+     "seconds": 4.8,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21077,
+     "position": 2
+    }
+   }
+  },
+  "v080": {
+   "id": "v080",
+   "group": "H",
+   "group_name": "低沉磁性系",
+   "label": "低音少女",
+   "code": "H10",
+   "description": "声音偏低的少女，音区中低，嗓音略沙，语气平静，语速平稳。",
+   "seed": 1080,
+   "clips": {
+    "zh": {
+     "seconds": 3.52,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 501044,
+     "position": 1
+    },
+    "ja": {
+     "seconds": 5.61,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21077,
+     "position": 3
+    },
+    "en": {
+     "seconds": 3.92,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21077,
+     "position": 3
+    }
+   }
+  },
+  "v081": {
+   "id": "v081",
+   "group": "I",
+   "group_name": "中性帅气系",
+   "label": "少年感",
+   "code": "I01",
+   "description": "中性的少女，像清爽的少年，音区中低，干净利落，语速偏快，自信。",
+   "seed": 1081,
+   "clips": {
+    "zh": {
+     "seconds": 3.6,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1081,
+     "position": 0
+    },
+    "ja": {
+     "seconds": 5.45,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21081,
+     "position": 0
+    },
+    "en": {
+     "seconds": 4.14,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21081,
+     "position": 0
+    }
+   }
+  },
+  "v082": {
+   "id": "v082",
+   "group": "I",
+   "group_name": "中性帅气系",
+   "label": "王子系",
+   "code": "I02",
+   "description": "帅气的王子系少女，音区中低，声音清朗，语气从容，温柔而有魅力。",
+   "seed": 1082,
+   "clips": {
+    "zh": {
+     "seconds": 3.6,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1081,
+     "position": 1
+    },
+    "ja": {
+     "seconds": 5.28,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21081,
+     "position": 1
+    },
+    "en": {
+     "seconds": 4.62,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21081,
+     "position": 1
+    }
+   }
+  },
+  "v083": {
+   "id": "v083",
+   "group": "I",
+   "group_name": "中性帅气系",
+   "label": "英气骑士",
+   "code": "I03",
+   "description": "英气的少女，音区中等，声音爽朗，语气坚定，语速适中。",
+   "seed": 1083,
+   "clips": {
+    "zh": {
+     "seconds": 3.68,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1081,
+     "position": 2
+    },
+    "ja": {
+     "seconds": 6.3,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21081,
+     "position": 2
+    },
+    "en": {
+     "seconds": 4.54,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21081,
+     "position": 2
+    }
+   }
+  },
+  "v084": {
+   "id": "v084",
+   "group": "I",
+   "group_name": "中性帅气系",
+   "label": "男役",
+   "code": "I04",
+   "description": "舞台剧男役般的女声，音区中低，声音磁性，语气潇洒，语速适中。",
+   "seed": 1084,
+   "clips": {
+    "zh": {
+     "seconds": 4.72,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1081,
+     "position": 3
+    },
+    "ja": {
+     "seconds": 6.19,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21081,
+     "position": 3
+    },
+    "en": {
+     "seconds": 4.26,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21081,
+     "position": 3
+    }
+   }
+  },
+  "v085": {
+   "id": "v085",
+   "group": "I",
+   "group_name": "中性帅气系",
+   "label": "中性随和",
+   "code": "I05",
+   "description": "中性的少年感嗓音，音区中等，声音清澈，语气随和，语速适中偏快。",
+   "seed": 1085,
+   "clips": {
+    "zh": {
+     "seconds": 3.52,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1081,
+     "position": 4
+    },
+    "ja": {
+     "seconds": 5.55,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21085,
+     "position": 0
+    },
+    "en": {
+     "seconds": 4.24,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21085,
+     "position": 0
+    }
+   }
+  },
+  "v086": {
+   "id": "v086",
+   "group": "I",
+   "group_name": "中性帅气系",
+   "label": "清澈少年（男）",
+   "code": "I06",
+   "description": "清澈的年轻男声，少年音，音区中等偏低，温和稳重。",
+   "seed": 1086,
+   "clips": {
+    "zh": {
+     "seconds": 4.16,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1081,
+     "position": 5
+    },
+    "ja": {
+     "seconds": 5.23,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21085,
+     "position": 1
+    },
+    "en": {
+     "seconds": 3.76,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21085,
+     "position": 1
+    }
+   }
+  },
+  "v087": {
+   "id": "v087",
+   "group": "I",
+   "group_name": "中性帅气系",
+   "label": "温柔少年（男）",
+   "code": "I07",
+   "description": "温柔的少年音男声，音区中等，声音柔和，语气腼腆，语速适中。",
+   "seed": 1087,
+   "clips": {
+    "zh": {
+     "seconds": 4.24,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1081,
+     "position": 6
+    },
+    "ja": {
+     "seconds": 5.61,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21085,
+     "position": 2
+    },
+    "en": {
+     "seconds": 4.32,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21085,
+     "position": 2
+    }
+   }
+  },
+  "v088": {
+   "id": "v088",
+   "group": "I",
+   "group_name": "中性帅气系",
+   "label": "沉稳青年（男）",
+   "code": "I08",
+   "description": "沉稳的年轻男声，音区中低，声音温厚，语速平稳。",
+   "seed": 1088,
+   "clips": {
+    "zh": {
+     "seconds": 4.56,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1081,
+     "position": 7
+    },
+    "ja": {
+     "seconds": 5.69,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21085,
+     "position": 3
+    },
+    "en": {
+     "seconds": 3.52,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21085,
+     "position": 3
+    }
+   }
+  },
+  "v089": {
+   "id": "v089",
+   "group": "I",
+   "group_name": "中性帅气系",
+   "label": "活泼少年（男）",
+   "code": "I09",
+   "description": "活泼的少年音男声，音区中高，声音明朗，语气开朗，语速偏快。",
+   "seed": 1089,
+   "clips": {
+    "zh": {
+     "seconds": 3.52,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1089,
+     "position": 0
+    },
+    "ja": {
+     "seconds": 5.36,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21089,
+     "position": 0
+    },
+    "en": {
+     "seconds": 4.0,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21089,
+     "position": 0
+    }
+   }
+  },
+  "v090": {
+   "id": "v090",
+   "group": "I",
+   "group_name": "中性帅气系",
+   "label": "中性旁白",
+   "code": "I10",
+   "description": "中性的旁白声，音区中等，声音平和清晰，语速适中，不带明显性别特征。",
+   "seed": 1090,
+   "clips": {
+    "zh": {
+     "seconds": 4.4,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1089,
+     "position": 1
+    },
+    "ja": {
+     "seconds": 5.92,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21089,
+     "position": 1
+    },
+    "en": {
+     "seconds": 3.76,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21089,
+     "position": 1
+    }
+   }
+  },
+  "v091": {
+   "id": "v091",
+   "group": "J",
+   "group_name": "空灵梦幻系",
+   "label": "空灵",
+   "code": "J01",
+   "description": "空灵飘渺的少女，声音轻盈带一点回响感，音区中高，语速偏慢。",
+   "seed": 1091,
+   "clips": {
+    "zh": {
+     "seconds": 4.4,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1089,
+     "position": 2
+    },
+    "ja": {
+     "seconds": 6.32,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21089,
+     "position": 2
+    },
+    "en": {
+     "seconds": 4.64,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21089,
+     "position": 2
+    }
+   }
+  },
+  "v092": {
+   "id": "v092",
+   "group": "J",
+   "group_name": "空灵梦幻系",
+   "label": "巫女",
+   "code": "J02",
+   "description": "神圣安静的巫女少女，音区中等，声音清澈肃穆，语速偏慢，吐字庄重。",
+   "seed": 1092,
+   "clips": {
+    "zh": {
+     "seconds": 5.2,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1089,
+     "position": 3
+    },
+    "ja": {
+     "seconds": 5.99,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21089,
+     "position": 3
+    },
+    "en": {
+     "seconds": 3.92,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21089,
+     "position": 3
+    }
+   }
+  },
+  "v093": {
+   "id": "v093",
+   "group": "J",
+   "group_name": "空灵梦幻系",
+   "label": "妖精",
+   "code": "J03",
+   "description": "灵动的妖精少女，音区偏高，声音轻盈跳跃，语气好奇，语速适中偏快。",
+   "seed": 1093,
+   "clips": {
+    "zh": {
+     "seconds": 3.52,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1089,
+     "position": 4
+    },
+    "ja": {
+     "seconds": 6.13,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21093,
+     "position": 0
+    },
+    "en": {
+     "seconds": 4.51,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21093,
+     "position": 0
+    }
+   }
+  },
+  "v094": {
+   "id": "v094",
+   "group": "J",
+   "group_name": "空灵梦幻系",
+   "label": "星空",
+   "code": "J04",
+   "description": "梦幻的少女，音区中高，声音柔和如星光，语速偏慢，带一点遥远感。",
+   "seed": 1094,
+   "clips": {
+    "zh": {
+     "seconds": 5.52,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1089,
+     "position": 5
+    },
+    "ja": {
+     "seconds": 6.48,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21093,
+     "position": 1
+    },
+    "en": {
+     "seconds": 4.64,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21093,
+     "position": 1
+    }
+   }
+  },
+  "v095": {
+   "id": "v095",
+   "group": "J",
+   "group_name": "空灵梦幻系",
+   "label": "人偶",
+   "code": "J05",
+   "description": "精致安静的人偶少女，音区中等，声音平滑无瑕，语气平静，语速匀速。",
+   "seed": 1095,
+   "clips": {
+    "zh": {
+     "seconds": 4.26,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1089,
+     "position": 6
+    },
+    "ja": {
+     "seconds": 6.25,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21093,
+     "position": 2
+    },
+    "en": {
+     "seconds": 4.32,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21093,
+     "position": 2
+    }
+   }
+  },
+  "v096": {
+   "id": "v096",
+   "group": "J",
+   "group_name": "空灵梦幻系",
+   "label": "森林少女",
+   "code": "J06",
+   "description": "温柔神秘的森林少女，音区中等，声音柔软带气声，语速偏慢。",
+   "seed": 1096,
+   "clips": {
+    "zh": {
+     "seconds": 4.96,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 501044,
+     "position": 2
+    },
+    "ja": {
+     "seconds": 6.22,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21093,
+     "position": 3
+    },
+    "en": {
+     "seconds": 4.48,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21093,
+     "position": 3
+    }
+   }
+  },
+  "v097": {
+   "id": "v097",
+   "group": "J",
+   "group_name": "空灵梦幻系",
+   "label": "精灵",
+   "code": "J07",
+   "description": "清透纯净的精灵少女，音区中高，声音明亮干净，语速适中，带古老的庄重。",
+   "seed": 1097,
+   "clips": {
+    "zh": {
+     "seconds": 3.84,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 501044,
+     "position": 3
+    },
+    "ja": {
+     "seconds": 5.9,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21097,
+     "position": 0
+    },
+    "en": {
+     "seconds": 5.12,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21097,
+     "position": 0
+    }
+   }
+  },
+  "v098": {
+   "id": "v098",
+   "group": "J",
+   "group_name": "空灵梦幻系",
+   "label": "梦中人",
+   "code": "J08",
+   "description": "朦胧的少女，音区中等，声音柔软模糊，像梦呓，语速偏慢。",
+   "seed": 1098,
+   "clips": {
+    "zh": {
+     "seconds": 6.0,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1097,
+     "position": 1
+    },
+    "ja": {
+     "seconds": 6.45,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21097,
+     "position": 1
+    },
+    "en": {
+     "seconds": 5.52,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21097,
+     "position": 1
+    }
+   }
+  },
+  "v099": {
+   "id": "v099",
+   "group": "J",
+   "group_name": "空灵梦幻系",
+   "label": "天使",
+   "code": "J09",
+   "description": "圣洁的少女，音区中高，声音透明柔和，语气温柔，语速偏慢。",
+   "seed": 1099,
+   "clips": {
+    "zh": {
+     "seconds": 5.52,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 1097,
+     "position": 2
+    },
+    "ja": {
+     "seconds": 7.24,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21097,
+     "position": 2
+    },
+    "en": {
+     "seconds": 4.88,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21097,
+     "position": 2
+    }
+   }
+  },
+  "v100": {
+   "id": "v100",
+   "group": "J",
+   "group_name": "空灵梦幻系",
+   "label": "海",
+   "code": "J10",
+   "description": "温柔深邃的少女，音区中低，声音柔和而有深度，语速偏慢，像海浪。",
+   "seed": 1100,
+   "clips": {
+    "zh": {
+     "seconds": 5.56,
+     "method": "design",
+     "attempt": 0,
+     "batch_seed": 501044,
+     "position": 4
+    },
+    "ja": {
+     "seconds": 6.16,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21097,
+     "position": 3
+    },
+    "en": {
+     "seconds": 4.16,
+     "method": "clone-xvec",
+     "attempt": 0,
+     "batch_seed": 21097,
+     "position": 3
+    }
+   }
+  }
+ }
+}

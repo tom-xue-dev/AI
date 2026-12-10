@@ -1,0 +1,63 @@
+define ${prefix}_sprite_poses = ${poses}
+define ${prefix}_sprite_expressions = ${expressions}
+
+transform ${prefix}_sprite_fit:
+    zoom ${zoom}
+    xalign 0.5
+    yalign 1.0
+
+init python:
+    def ${prefix}_sprite(pose="idle", expression="neutral"):
+        root = "${relative}"
+        master = root + "/body/idle.png"
+        layers = [(0, 0), master]
+        if pose != "idle":
+            action = root + "/action/" + pose
+            layers = [(0, 0), AlphaMask(master, action + "_keep.png"), (0, 0), action + ".png"]
+        return Composite(
+            ${canvas},
+            *layers,
+            ${origin}, root + "/expression/" + expression + ".png",
+        )
+
+label ${prefix}_sprite_demo:
+    scene bg classroom
+    call screen ${prefix}_sprite_picker
+    return
+
+screen ${prefix}_sprite_picker():
+    modal True
+    default pose = "idle"
+    default expression = "neutral"
+
+    add Solid("#181a2633")
+    fixed:
+        xpos int(config.screen_width * 0.36)
+        xsize int(config.screen_width * 0.64)
+        ysize config.screen_height
+        add ${prefix}_sprite(pose, expression) at ${prefix}_sprite_fit
+
+    frame:
+        xalign 0.03
+        yalign 0.5
+        xsize int(config.screen_width * 0.30)
+        ysize int(config.screen_height * 0.84)
+        padding (24, 24)
+        background Solid("#202433ed")
+        viewport:
+            mousewheel True
+            draggable True
+            vbox:
+                spacing 7
+                label ${title}
+                text "动作"
+                for pose_id, title in ${prefix}_sprite_poses:
+                    textbutton title:
+                        action SetScreenVariable("pose", pose_id)
+                        selected pose == pose_id
+                text "表情"
+                for face_id, title in ${prefix}_sprite_expressions:
+                    textbutton title:
+                        action SetScreenVariable("expression", face_id)
+                        selected expression == face_id
+                textbutton "返回标题" action Return()

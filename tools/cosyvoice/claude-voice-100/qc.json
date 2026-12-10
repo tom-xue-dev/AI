@@ -1,0 +1,4313 @@
+{
+ "clips": {
+  "v001_zh": {
+   "mtime": 1796834568.8749266,
+   "seconds": 4.24,
+   "heard": "你好,我叫Code。今天就让我来带你参观校园。",
+   "match": 0.905,
+   "f0": 235,
+   "ok": true
+  },
+  "v002_zh": {
+   "mtime": 1796834568.8963795,
+   "seconds": 5.07,
+   "heard": "你好,我叫Caude。今天就让我来带你参观校园。",
+   "match": 0.977,
+   "f0": 234,
+   "ok": true
+  },
+  "v003_zh": {
+   "mtime": 1796834568.9227064,
+   "seconds": 4.16,
+   "heard": "你好,我叫Clod,今天就让我来带你参观校园。",
+   "match": 0.905,
+   "f0": 289,
+   "ok": true
+  },
+  "v004_zh": {
+   "mtime": 1796834568.949434,
+   "seconds": 4.0,
+   "heard": "你好,我叫Cloud。今天就让我来带你参观校园。",
+   "match": 0.93,
+   "f0": 275,
+   "ok": true
+  },
+  "v005_zh": {
+   "mtime": 1796834568.9742608,
+   "seconds": 3.68,
+   "heard": "你好,我叫Claude。今天就让我来带你参观校园。",
+   "match": 1.0,
+   "f0": 369,
+   "ok": true
+  },
+  "v006_zh": {
+   "mtime": 1796834568.9963672,
+   "seconds": 4.96,
+   "heard": "你好,我叫Code。今天就让我来带你参观校园。",
+   "match": 0.905,
+   "f0": 209,
+   "ok": true
+  },
+  "v007_zh": {
+   "mtime": 1796834569.026732,
+   "seconds": 4.64,
+   "heard": "你好,我叫Cloud。今天就让我来带你参观校园。",
+   "match": 0.93,
+   "f0": 262,
+   "ok": true
+  },
+  "v008_zh": {
+   "mtime": 1796834569.0534143,
+   "seconds": 4.4,
+   "heard": "你好,我叫克勒德。今天就让我来带你参观校园。",
+   "match": 0.78,
+   "f0": 284,
+   "ok": true
+  },
+  "v009_zh": {
+   "mtime": 1796834594.5333872,
+   "seconds": 4.64,
+   "heard": "你好,我叫Cloud。今天就让我来带你参观校园。",
+   "match": 0.93,
+   "f0": 206,
+   "ok": true
+  },
+  "v010_zh": {
+   "mtime": 1796834594.564962,
+   "seconds": 4.24,
+   "heard": "你好,我叫克奥德。今天就让我来带你参观校园。",
+   "match": 0.78,
+   "f0": 378,
+   "ok": true
+  },
+  "v011_zh": {
+   "mtime": 1796834594.591376,
+   "seconds": 5.29,
+   "heard": "你好,我叫Claude。今天就让我来带你参观校园。",
+   "match": 1.0,
+   "f0": 163,
+   "ok": true
+  },
+  "v012_zh": {
+   "mtime": 1796834594.6204922,
+   "seconds": 4.72,
+   "heard": "你好,我叫Code。今天就让我来带你参观校园。",
+   "match": 0.905,
+   "f0": 205,
+   "ok": true
+  },
+  "v013_zh": {
+   "mtime": 1796834594.6493678,
+   "seconds": 4.8,
+   "heard": "你好,我叫Caud,今天就让我来带你参观校园。",
+   "match": 0.952,
+   "f0": 184,
+   "ok": true
+  },
+  "v014_zh": {
+   "mtime": 1796834594.6788192,
+   "seconds": 3.84,
+   "heard": "你好,我叫Clout。今天就让我来带你参观校园。",
+   "match": 0.884,
+   "f0": 236,
+   "ok": true
+  },
+  "v015_zh": {
+   "mtime": 1796834594.703416,
+   "seconds": 5.44,
+   "heard": "你好,我叫克奥的。今天就让我来带你参观校园。",
+   "match": 0.78,
+   "f0": 193,
+   "ok": true
+  },
+  "v016_zh": {
+   "mtime": 1796834594.7332056,
+   "seconds": 4.64,
+   "heard": "你好,我叫克勾德。今天就让我来带你参观校园。",
+   "match": 0.78,
+   "f0": 164,
+   "ok": true
+  },
+  "v017_zh": {
+   "mtime": 1796834621.7031138,
+   "seconds": 3.36,
+   "heard": "你好,我叫克德。今天就让我来带你参观校园。",
+   "match": 0.8,
+   "f0": 271,
+   "ok": true
+  },
+  "v018_zh": {
+   "mtime": 1796834621.7252848,
+   "seconds": 4.16,
+   "heard": "你好,我叫Cloud。今天就让我来带你参观校园。",
+   "match": 0.93,
+   "f0": 171,
+   "ok": true
+  },
+  "v019_zh": {
+   "mtime": 1796834621.7488575,
+   "seconds": 5.13,
+   "heard": "你好,我叫Clode。今天就让我来带你参观校园。",
+   "match": 0.93,
+   "f0": 175,
+   "ok": true
+  },
+  "v020_zh": {
+   "mtime": 1796834621.7792647,
+   "seconds": 4.08,
+   "heard": "你好,我叫Code。今天就让我来带你参观校园。",
+   "match": 0.905,
+   "f0": 200,
+   "ok": true
+  },
+  "v021_zh": {
+   "mtime": 1796834621.8051736,
+   "seconds": 3.76,
+   "heard": "你好,我叫克罗德。今天就让我来带你参观校园。",
+   "match": 0.78,
+   "f0": 368,
+   "ok": true
+  },
+  "v022_zh": {
+   "mtime": 1796834621.8288558,
+   "seconds": 3.68,
+   "heard": "你好,我叫Quad。今天就让我来带你参观校园。",
+   "match": 0.857,
+   "f0": 396,
+   "ok": true
+  },
+  "v023_zh": {
+   "mtime": 1796835198.19061,
+   "seconds": 3.28,
+   "heard": "你好,我叫Claude。今天就让我来带你参观校园。",
+   "match": 1.0,
+   "f0": 340,
+   "ok": true
+  },
+  "v024_zh": {
+   "mtime": 1796834621.8751938,
+   "seconds": 3.6,
+   "heard": "你好,我叫Cloud。今天就让我来带你参观校园。",
+   "match": 0.93,
+   "f0": 318,
+   "ok": true
+  },
+  "v025_zh": {
+   "mtime": 1796834648.0367985,
+   "seconds": 3.6,
+   "heard": "你好,我叫Cold。今天就让我来带你参观校园。",
+   "match": 0.905,
+   "f0": 390,
+   "ok": true
+  },
+  "v026_zh": {
+   "mtime": 1796835198.2103674,
+   "seconds": 3.98,
+   "heard": "你好,我叫Colout。今天就让我来带你参观校园。",
+   "match": 0.864,
+   "f0": 361,
+   "ok": true
+  },
+  "v027_zh": {
+   "mtime": 1796834648.0856879,
+   "seconds": 3.84,
+   "heard": "你好,我叫Colder。今天就让我来带你参观校园。",
+   "match": 0.909,
+   "f0": 419,
+   "ok": true
+  },
+  "v028_zh": {
+   "mtime": 1796834648.11313,
+   "seconds": 3.92,
+   "heard": "你好,我叫Clout。今天就让我来带你参观校园。",
+   "match": 0.884,
+   "f0": 314,
+   "ok": true
+  },
+  "v029_zh": {
+   "mtime": 1796834648.1386547,
+   "seconds": 3.2,
+   "heard": "你好,我叫Club!今天就让我来带你参观校园!",
+   "match": 0.905,
+   "f0": 408,
+   "ok": true
+  },
+  "v030_zh": {
+   "mtime": 1796834648.1607518,
+   "seconds": 3.84,
+   "heard": "你好,我叫Clode。今天就让我来带你参观校园。",
+   "match": 0.93,
+   "f0": 315,
+   "ok": true
+  },
+  "v031_zh": {
+   "mtime": 1796835198.2334235,
+   "seconds": 3.76,
+   "heard": "你好,我叫Claude。今天就让我来带你参观校园。",
+   "match": 1.0,
+   "f0": 349,
+   "ok": true
+  },
+  "v032_zh": {
+   "mtime": 1796834648.2205708,
+   "seconds": 4.96,
+   "heard": "你好,我叫Claude。今天就让我来带你参观校园。",
+   "match": 1.0,
+   "f0": 355,
+   "ok": true
+  },
+  "v033_zh": {
+   "mtime": 1796834678.5903482,
+   "seconds": 4.67,
+   "heard": "你好,我叫骷髅的。今天就让我来带你参观校园。",
+   "match": 0.78,
+   "f0": 277,
+   "ok": true
+  },
+  "v034_zh": {
+   "mtime": 1796834678.622774,
+   "seconds": 5.44,
+   "heard": "你好,我叫Claude。今天,就让我来带你参观校园。",
+   "match": 1.0,
+   "f0": 344,
+   "ok": true
+  },
+  "v035_zh": {
+   "mtime": 1796835198.2554584,
+   "seconds": 4.32,
+   "heard": "你好,我叫Clode。今天就让我来带你参观校园。",
+   "match": 0.93,
+   "f0": 358,
+   "ok": true
+  },
+  "v036_zh": {
+   "mtime": 1796834678.6989274,
+   "seconds": 5.66,
+   "heard": "你好,我叫Cloud。今天就让我来带你参观校园。",
+   "match": 0.93,
+   "f0": 345,
+   "ok": true
+  },
+  "v037_zh": {
+   "mtime": 1796834678.7324255,
+   "seconds": 4.32,
+   "heard": "你好,我叫Cloud。今天就让我来带你参观校园。",
+   "match": 0.93,
+   "f0": 364,
+   "ok": true
+  },
+  "v038_zh": {
+   "mtime": 1796834678.7606602,
+   "seconds": 3.84,
+   "heard": "你好,我叫Cloud。今天就让我来带你参观校园。",
+   "match": 0.93,
+   "f0": 345,
+   "ok": true
+  },
+  "v039_zh": {
+   "mtime": 1796834678.7848516,
+   "seconds": 4.16,
+   "heard": "你好,我叫柯德。今天就让我来带你参观校园。",
+   "match": 0.8,
+   "f0": 333,
+   "ok": true
+  },
+  "v040_zh": {
+   "mtime": 1796835198.2790105,
+   "seconds": 4.08,
+   "heard": "你好,我叫Court。今天就让我来带你参观校园。",
+   "match": 0.837,
+   "f0": 309,
+   "ok": true
+  },
+  "v041_zh": {
+   "mtime": 1796834756.4914174,
+   "seconds": 4.16,
+   "heard": "你好,我叫Claude。今天就让我来带你参观校园。",
+   "match": 1.0,
+   "f0": 262,
+   "ok": true
+  },
+  "v042_zh": {
+   "mtime": 1796834756.5183241,
+   "seconds": 5.04,
+   "heard": "你好,我叫克洛德。今天就让我来带你参观校园。",
+   "match": 0.78,
+   "f0": 351,
+   "ok": true
+  },
+  "v043_zh": {
+   "mtime": 1796834756.545697,
+   "seconds": 8.3,
+   "heard": "你好,我叫Claude。今天,就让我来带你参观校园。",
+   "match": 1.0,
+   "f0": 224,
+   "ok": true
+  },
+  "v044_zh": {
+   "mtime": 1796835221.8918188,
+   "seconds": 4.64,
+   "heard": "你好,我叫克奥特。今天就让我来带你参观校园。",
+   "match": 0.78,
+   "f0": 234,
+   "ok": true
+  },
+  "v045_zh": {
+   "mtime": 1796834756.611052,
+   "seconds": 3.52,
+   "heard": "你好,我叫Coad。今天就让我来带你参观校园。",
+   "match": 0.905,
+   "f0": 267,
+   "ok": true
+  },
+  "v046_zh": {
+   "mtime": 1796834756.6349971,
+   "seconds": 5.76,
+   "heard": "你好,我叫Code。今天,就让我来带你参观校园。",
+   "match": 0.905,
+   "f0": 318,
+   "ok": true
+  },
+  "v047_zh": {
+   "mtime": 1796834756.6699014,
+   "seconds": 4.56,
+   "heard": "你好,我叫Cloud。今天就让我来带你参观校园。",
+   "match": 0.93,
+   "f0": 251,
+   "ok": true
+  },
+  "v048_zh": {
+   "mtime": 1796834756.7002943,
+   "seconds": 5.52,
+   "heard": "你好,我叫骷髅的。今天就让我来带你参观校园。",
+   "match": 0.78,
+   "f0": 278,
+   "ok": true
+  },
+  "v049_zh": {
+   "mtime": 1796834780.8776138,
+   "seconds": 5.44,
+   "heard": "你好,我叫Cloud。今天,就让我来带你参观校园。",
+   "match": 0.93,
+   "f0": 287,
+   "ok": true
+  },
+  "v050_zh": {
+   "mtime": 1796834780.9060533,
+   "seconds": 4.0,
+   "heard": "你好,我叫Clode。今天就让我来带你参观校园。",
+   "match": 0.93,
+   "f0": 291,
+   "ok": true
+  },
+  "v051_zh": {
+   "mtime": 1796834780.9319124,
+   "seconds": 4.24,
+   "heard": "你好,我叫克勞德。今天就让我来带你参观校园。",
+   "match": 0.78,
+   "f0": 195,
+   "ok": true
+  },
+  "v052_zh": {
+   "mtime": 1796834780.959968,
+   "seconds": 4.08,
+   "heard": "你好,我叫克奥的。今天就让我来带你参观校园。",
+   "match": 0.78,
+   "f0": 205,
+   "ok": true
+  },
+  "v053_zh": {
+   "mtime": 1796834780.9851553,
+   "seconds": 4.24,
+   "heard": "你好,我叫Code。今天就让我来带你参观校园。",
+   "match": 0.905,
+   "f0": 178,
+   "ok": true
+  },
+  "v054_zh": {
+   "mtime": 1796834781.0121753,
+   "seconds": 4.72,
+   "heard": "你好,我叫Claude。今天就让我来带你参观校园。",
+   "match": 1.0,
+   "f0": 258,
+   "ok": true
+  },
+  "v055_zh": {
+   "mtime": 1796834781.0394087,
+   "seconds": 3.92,
+   "heard": "你好,我叫Cloud。今天就让我来带你参观校园。",
+   "match": 0.93,
+   "f0": 258,
+   "ok": true
+  },
+  "v056_zh": {
+   "mtime": 1796834781.0630164,
+   "seconds": 5.08,
+   "heard": "你好,我叫Clod.今天就让我来带你参观校园。",
+   "match": 0.905,
+   "f0": 243,
+   "ok": true
+  },
+  "v057_zh": {
+   "mtime": 1796834806.1739542,
+   "seconds": 5.6,
+   "heard": "你好,我叫Cloud。今天就让我来带你参观校园。",
+   "match": 0.93,
+   "f0": 250,
+   "ok": true
+  },
+  "v058_zh": {
+   "mtime": 1796834806.2040043,
+   "seconds": 4.32,
+   "heard": "你好,我叫克勞德。今天就让我来带你参观校园。",
+   "match": 0.78,
+   "f0": 179,
+   "ok": true
+  },
+  "v059_zh": {
+   "mtime": 1796834806.2301097,
+   "seconds": 4.16,
+   "heard": "你好,我叫Cloud。今天就让我来带你参观校园。",
+   "match": 0.93,
+   "f0": 274,
+   "ok": true
+  },
+  "v060_zh": {
+   "mtime": 1796834806.2550795,
+   "seconds": 4.88,
+   "heard": "你好,我叫Clode。今天就让我来带你参观校园。",
+   "match": 0.93,
+   "f0": 220,
+   "ok": true
+  },
+  "v061_zh": {
+   "mtime": 1796834806.2819345,
+   "seconds": 4.0,
+   "heard": "你好,我叫克勒德。今天就让我来带你参观校园。",
+   "match": 0.78,
+   "f0": 336,
+   "ok": true
+  },
+  "v062_zh": {
+   "mtime": 1796834806.305904,
+   "seconds": 4.0,
+   "heard": "你好,我叫Cloud。今天就让我来带你参观校园。",
+   "match": 0.93,
+   "f0": 214,
+   "ok": true
+  },
+  "v063_zh": {
+   "mtime": 1796834806.3300073,
+   "seconds": 3.52,
+   "heard": "你好,我叫Claude。今天就让我来带你参观校园。",
+   "match": 1.0,
+   "f0": 317,
+   "ok": true
+  },
+  "v064_zh": {
+   "mtime": 1796834806.3538184,
+   "seconds": 3.28,
+   "heard": "你好,我叫Cold。今天就让我来带你参观校园。",
+   "match": 0.905,
+   "f0": 341,
+   "ok": true
+  },
+  "v065_zh": {
+   "mtime": 1796834833.4150968,
+   "seconds": 3.76,
+   "heard": "你好,我叫Cloud。今天就让我来带你参观校园。",
+   "match": 0.93,
+   "f0": 325,
+   "ok": true
+  },
+  "v066_zh": {
+   "mtime": 1796834833.4374976,
+   "seconds": 4.64,
+   "heard": "你好,我叫Code。今天就让我来带你参观校园。",
+   "match": 0.905,
+   "f0": 163,
+   "ok": true
+  },
+  "v067_zh": {
+   "mtime": 1796834833.4651594,
+   "seconds": 4.24,
+   "heard": "你好,我叫Code。今天就让我来带你参观校园。",
+   "match": 0.905,
+   "f0": 243,
+   "ok": true
+  },
+  "v068_zh": {
+   "mtime": 1796834833.4905863,
+   "seconds": 3.68,
+   "heard": "你好,我叫Claude。今天就让我来带你参观校园。",
+   "match": 1.0,
+   "f0": 327,
+   "ok": true
+  },
+  "v069_zh": {
+   "mtime": 1796834833.5138872,
+   "seconds": 3.69,
+   "heard": "你好,我叫克尔的。今天,就让我来带你参观校园。",
+   "match": 0.78,
+   "f0": 317,
+   "ok": true
+  },
+  "v070_zh": {
+   "mtime": 1796834833.5355363,
+   "seconds": 3.52,
+   "heard": "你好,我叫Cloud。今天就让我来带你参观校园。",
+   "match": 0.93,
+   "f0": 310,
+   "ok": true
+  },
+  "v071_zh": {
+   "mtime": 1796834833.5587738,
+   "seconds": 5.47,
+   "heard": "你好,我叫Cole。今天就让我来带你参观校园。",
+   "match": 0.905,
+   "f0": 176,
+   "ok": true
+  },
+  "v072_zh": {
+   "mtime": 1796834833.589918,
+   "seconds": 4.6,
+   "heard": "你好,我叫 Claude。今天就让我来带你参观校园。",
+   "match": 1.0,
+   "f0": 162,
+   "ok": true
+  },
+  "v073_zh": {
+   "mtime": 1796834857.7123995,
+   "seconds": 4.32,
+   "heard": "你好,我叫Cow的。今天就让我来带你参观校园。",
+   "match": 0.81,
+   "f0": 170,
+   "ok": true
+  },
+  "v074_zh": {
+   "mtime": 1796834857.7359202,
+   "seconds": 4.42,
+   "heard": "你好,我叫Code。今天就让我来带你参观校园。",
+   "match": 0.905,
+   "f0": 167,
+   "ok": true
+  },
+  "v075_zh": {
+   "mtime": 1796834857.7604823,
+   "seconds": 4.24,
+   "heard": "你好,我叫Clode。今天就让我来带你参观校园。",
+   "match": 0.93,
+   "f0": 169,
+   "ok": true
+  },
+  "v076_zh": {
+   "mtime": 1796834857.7867384,
+   "seconds": 5.44,
+   "heard": "你好,我叫Claude。今天就让我来带你参观校园。",
+   "match": 1.0,
+   "f0": 239,
+   "ok": true
+  },
+  "v077_zh": {
+   "mtime": 1796834857.8164403,
+   "seconds": 4.0,
+   "heard": "你好,我叫克尔德。今天就让我来带你参观校园。",
+   "match": 0.78,
+   "f0": 157,
+   "ok": true
+  },
+  "v078_zh": {
+   "mtime": 1796834857.8408284,
+   "seconds": 3.6,
+   "heard": "你好,我叫Court。今天就让我来带你参观校园。",
+   "match": 0.837,
+   "f0": 214,
+   "ok": true
+  },
+  "v079_zh": {
+   "mtime": 1796834857.8646314,
+   "seconds": 5.04,
+   "heard": "你好,我叫Clode。今天就让我来带你参观校园。",
+   "match": 0.93,
+   "f0": 184,
+   "ok": true
+  },
+  "v080_zh": {
+   "mtime": 1796835221.9181676,
+   "seconds": 3.52,
+   "heard": "你好,我叫卡拉,今天就让我来带你参观校园。",
+   "match": 0.8,
+   "f0": 208,
+   "ok": true
+  },
+  "v081_zh": {
+   "mtime": 1796834878.904135,
+   "seconds": 3.6,
+   "heard": "你好,我叫克勞德。今天就让我来带你参观校园。",
+   "match": 0.78,
+   "f0": 269,
+   "ok": true
+  },
+  "v082_zh": {
+   "mtime": 1796834878.9278913,
+   "seconds": 3.6,
+   "heard": "你好,我叫Claude。今天就让我来带你参观校园。",
+   "match": 1.0,
+   "f0": 286,
+   "ok": true
+  },
+  "v083_zh": {
+   "mtime": 1796834878.9544513,
+   "seconds": 3.68,
+   "heard": "你好,我叫Cloud。今天就让我来带你参观校园。",
+   "match": 0.93,
+   "f0": 267,
+   "ok": true
+  },
+  "v084_zh": {
+   "mtime": 1796834878.9795403,
+   "seconds": 4.72,
+   "heard": "你好,我叫Clod,今天就让我来带你参观校园。",
+   "match": 0.905,
+   "f0": 116,
+   "ok": true
+  },
+  "v085_zh": {
+   "mtime": 1796834879.009077,
+   "seconds": 3.52,
+   "heard": "你好,我叫Claw的。今天就让我来带你参观校园。",
+   "match": 0.884,
+   "f0": 172,
+   "ok": true
+  },
+  "v086_zh": {
+   "mtime": 1796834879.0339122,
+   "seconds": 4.16,
+   "heard": "你好,我叫骷髅的。今天就让我来带你参观校园。",
+   "match": 0.78,
+   "f0": 152,
+   "ok": true
+  },
+  "v087_zh": {
+   "mtime": 1796834879.0600505,
+   "seconds": 4.24,
+   "heard": "你好,我叫Cloud。今天就让我来带你参观校园。",
+   "match": 0.93,
+   "f0": 142,
+   "ok": true
+  },
+  "v088_zh": {
+   "mtime": 1796834879.0864015,
+   "seconds": 4.56,
+   "heard": "你好,我叫Clode。今天就让我来带你参观校园。",
+   "match": 0.93,
+   "f0": 104,
+   "ok": true
+  },
+  "v089_zh": {
+   "mtime": 1796834905.601893,
+   "seconds": 3.52,
+   "heard": "你好,我叫Cow的。今天就让我来带你参观校园。",
+   "match": 0.81,
+   "f0": 269,
+   "ok": true
+  },
+  "v090_zh": {
+   "mtime": 1796834905.6262155,
+   "seconds": 4.4,
+   "heard": "你好,我叫Code。今天就让我来带你参观校园。",
+   "match": 0.905,
+   "f0": 115,
+   "ok": true
+  },
+  "v091_zh": {
+   "mtime": 1796834905.6560183,
+   "seconds": 4.4,
+   "heard": "你好,我叫Cold。今天就让我来带你参观校园。",
+   "match": 0.905,
+   "f0": 248,
+   "ok": true
+  },
+  "v092_zh": {
+   "mtime": 1796834905.684065,
+   "seconds": 5.2,
+   "heard": "你好,我叫Cold。今天就让我来带你参观校园。",
+   "match": 0.905,
+   "f0": 227,
+   "ok": true
+  },
+  "v093_zh": {
+   "mtime": 1796834905.7130058,
+   "seconds": 3.52,
+   "heard": "你好,我叫Cod.今天就让我来带你参观校园。",
+   "match": 0.878,
+   "f0": 372,
+   "ok": true
+  },
+  "v094_zh": {
+   "mtime": 1796834905.7380598,
+   "seconds": 5.52,
+   "heard": "你好,我叫Caught。今天就让我来带你参观校园。",
+   "match": 0.864,
+   "f0": 277,
+   "ok": true
+  },
+  "v095_zh": {
+   "mtime": 1796834905.7671094,
+   "seconds": 4.26,
+   "heard": "你好,我叫Cloud。今天就让我来带你参观校园。",
+   "match": 0.93,
+   "f0": 260,
+   "ok": true
+  },
+  "v096_zh": {
+   "mtime": 1796835221.9401352,
+   "seconds": 4.96,
+   "heard": "你好,我叫Claude。今天就让我来带你参观校园。",
+   "match": 1.0,
+   "f0": 216,
+   "ok": true
+  },
+  "v097_zh": {
+   "mtime": 1796835221.9676044,
+   "seconds": 3.84,
+   "heard": "你好,我叫克勒德。今天就让我来带你参观校园。",
+   "match": 0.78,
+   "f0": 361,
+   "ok": true
+  },
+  "v098_zh": {
+   "mtime": 1796834931.9339466,
+   "seconds": 6.0,
+   "heard": "你好,我叫Cloud。今天就让我来带你参观校园。",
+   "match": 0.93,
+   "f0": 234,
+   "ok": true
+  },
+  "v099_zh": {
+   "mtime": 1796834931.9810083,
+   "seconds": 5.52,
+   "heard": "你好,我叫Clod。今天就让我来带你参观校园。",
+   "match": 0.905,
+   "f0": 310,
+   "ok": true
+  },
+  "v100_zh": {
+   "mtime": 1796835221.992317,
+   "seconds": 5.56,
+   "heard": "你好,我叫Claude。今天就让我来带你参观校园。",
+   "match": 1.0,
+   "f0": 191,
+   "ok": true
+  },
+  "v001_ja": {
+   "mtime": 1796836771.934384,
+   "seconds": 6.56,
+   "heard": "こんにちは。私はクロードと言います。今日は私が学校をご案内しますね。",
+   "match": 0.968,
+   "f0": 239,
+   "ok": true
+  },
+  "v001_en": {
+   "mtime": 1796837548.332613,
+   "seconds": 4.72,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 244,
+   "ok": true
+  },
+  "v002_ja": {
+   "mtime": 1796836771.9780035,
+   "seconds": 5.77,
+   "heard": "こんにちは私はクロードと言います 今日は私が学校をご案内しますね",
+   "match": 0.968,
+   "f0": 225,
+   "ok": true
+  },
+  "v002_en": {
+   "mtime": 1796837548.3594337,
+   "seconds": 4.16,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 189,
+   "ok": true
+  },
+  "v003_ja": {
+   "mtime": 1796836772.0142174,
+   "seconds": 5.52,
+   "heard": "こんにちは私はクロードと言います 今日は私が学校をご案内しますね",
+   "match": 0.968,
+   "f0": 268,
+   "ok": true
+  },
+  "v003_en": {
+   "mtime": 1796837548.3845882,
+   "seconds": 4.44,
+   "heard": "Hello, my name is Claude. Today let me show you around the campus.",
+   "match": 1.0,
+   "f0": 269,
+   "ok": true
+  },
+  "v004_ja": {
+   "mtime": 1796836772.047968,
+   "seconds": 6.51,
+   "heard": "こんにちは。私はクロードと言います。今日は私が学校をご案内しますね。",
+   "match": 0.968,
+   "f0": 273,
+   "ok": true
+  },
+  "v004_en": {
+   "mtime": 1796837548.4134147,
+   "seconds": 5.21,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 277,
+   "ok": true
+  },
+  "v005_ja": {
+   "mtime": 1796836803.0353093,
+   "seconds": 6.05,
+   "heard": "こんにちは。私はクロードと言います。今日は私が学校をご案内しますね。",
+   "match": 0.968,
+   "f0": 356,
+   "ok": true
+  },
+  "v005_en": {
+   "mtime": 1796837572.2403815,
+   "seconds": 4.8,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 354,
+   "ok": true
+  },
+  "v006_ja": {
+   "mtime": 1796836803.0724018,
+   "seconds": 6.73,
+   "heard": "こんにちは私はクロードと言います 今日は私が学校をご案内しますね",
+   "match": 0.968,
+   "f0": 238,
+   "ok": true
+  },
+  "v006_en": {
+   "mtime": 1796837572.2687967,
+   "seconds": 4.67,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 228,
+   "ok": true
+  },
+  "v007_ja": {
+   "mtime": 1796836803.109666,
+   "seconds": 6.28,
+   "heard": "こんにちは、私はクロードと言います。今日は私が学校をご案内しますね。",
+   "match": 0.968,
+   "f0": 282,
+   "ok": true
+  },
+  "v007_en": {
+   "mtime": 1796837572.2957706,
+   "seconds": 3.84,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 253,
+   "ok": true
+  },
+  "v008_ja": {
+   "mtime": 1796836803.1463,
+   "seconds": 5.68,
+   "heard": "こんにちは私はクロードと言います今日は私が学校をご案内しますね",
+   "match": 0.968,
+   "f0": 271,
+   "ok": true
+  },
+  "v008_en": {
+   "mtime": 1796837572.3204217,
+   "seconds": 5.1,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 274,
+   "ok": true
+  },
+  "v009_ja": {
+   "mtime": 1796836834.8323164,
+   "seconds": 6.19,
+   "heard": "こんにちは。私はクロードと言います。今日は私が学校をご案内しますね。",
+   "match": 0.968,
+   "f0": 219,
+   "ok": true
+  },
+  "v009_en": {
+   "mtime": 1796837601.3678644,
+   "seconds": 4.72,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 207,
+   "ok": true
+  },
+  "v010_ja": {
+   "mtime": 1796836834.870679,
+   "seconds": 6.13,
+   "heard": "こんにちは私はクロードと言います 今日は私が学校をご案内しますね",
+   "match": 0.968,
+   "f0": 355,
+   "ok": true
+  },
+  "v010_en": {
+   "mtime": 1796837601.393604,
+   "seconds": 4.91,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 342,
+   "ok": true
+  },
+  "v011_ja": {
+   "mtime": 1796836834.9100296,
+   "seconds": 7.36,
+   "heard": "こんにちは。私はクロードと言います。今日は私が学校をご案内しますね。",
+   "match": 0.968,
+   "f0": 175,
+   "ok": true
+  },
+  "v011_en": {
+   "mtime": 1796837601.4278686,
+   "seconds": 5.8,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 164,
+   "ok": true
+  },
+  "v012_ja": {
+   "mtime": 1796836834.9565945,
+   "seconds": 7.07,
+   "heard": "こんにちは。私はクロードと言います。今日は私が学校をご案内しますね。",
+   "match": 0.968,
+   "f0": 217,
+   "ok": true
+  },
+  "v012_en": {
+   "mtime": 1796837601.465127,
+   "seconds": 4.96,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 198,
+   "ok": true
+  },
+  "v013_ja": {
+   "mtime": 1796836867.7287326,
+   "seconds": 6.67,
+   "heard": "こんにちは。私はクロードと言います。今日は私が学校をご案内しますね。",
+   "match": 0.968,
+   "f0": 212,
+   "ok": true
+  },
+  "v013_en": {
+   "mtime": 1796837627.5144272,
+   "seconds": 4.8,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 197,
+   "ok": true
+  },
+  "v014_ja": {
+   "mtime": 1796836867.7623339,
+   "seconds": 5.65,
+   "heard": "こんにちは私はクロードと言います 今日は私が学校をご案内しますね",
+   "match": 0.968,
+   "f0": 251,
+   "ok": true
+  },
+  "v014_en": {
+   "mtime": 1796837627.5446875,
+   "seconds": 3.76,
+   "heard": "Hello, my name is Claude. Today let me show you around the campus.",
+   "match": 1.0,
+   "f0": 216,
+   "ok": true
+  },
+  "v015_ja": {
+   "mtime": 1796836867.794474,
+   "seconds": 6.89,
+   "heard": "こんにちは。私はクロードと言います。 今日は私が学校をご案内しますね。",
+   "match": 0.968,
+   "f0": 196,
+   "ok": true
+  },
+  "v015_en": {
+   "mtime": 1796837627.5712502,
+   "seconds": 5.28,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 200,
+   "ok": true
+  },
+  "v016_ja": {
+   "mtime": 1796836867.8301425,
+   "seconds": 5.92,
+   "heard": "こんにちは。私はクロードと言います。今日は私が学校をご案内しますね。",
+   "match": 0.968,
+   "f0": 198,
+   "ok": true
+  },
+  "v016_en": {
+   "mtime": 1796837627.6040905,
+   "seconds": 5.04,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 182,
+   "ok": true
+  },
+  "v017_ja": {
+   "mtime": 1796836902.1872349,
+   "seconds": 5.5,
+   "heard": "こんにちは私はクロードと言います今日は私が学校をご案内しますね",
+   "match": 0.968,
+   "f0": 291,
+   "ok": true
+  },
+  "v017_en": {
+   "mtime": 1796837650.4585855,
+   "seconds": 4.25,
+   "heard": "Hello, my name is Claude today. Let me show you around the campus.",
+   "match": 1.0,
+   "f0": 256,
+   "ok": true
+  },
+  "v018_ja": {
+   "mtime": 1796836902.2186828,
+   "seconds": 6.0,
+   "heard": "こんにちは私はクロードと言います 今日は私が学校をご案内しますね",
+   "match": 0.968,
+   "f0": 202,
+   "ok": true
+  },
+  "v018_en": {
+   "mtime": 1796837650.4859724,
+   "seconds": 5.04,
+   "heard": "Hello, my name is Claude. Today let me show you around the campus.",
+   "match": 1.0,
+   "f0": 193,
+   "ok": true
+  },
+  "v019_ja": {
+   "mtime": 1796836902.2507029,
+   "seconds": 7.67,
+   "heard": "こんにちは。私はクロードと言います。今日は私が学校をご案内しますね。",
+   "match": 0.968,
+   "f0": 199,
+   "ok": true
+  },
+  "v019_en": {
+   "mtime": 1796837650.5166888,
+   "seconds": 4.08,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 181,
+   "ok": true
+  },
+  "v020_ja": {
+   "mtime": 1796836902.2935202,
+   "seconds": 6.62,
+   "heard": "こんにちは。私はクロードと言います。今日は私が学校をご案内しますね。",
+   "match": 0.968,
+   "f0": 234,
+   "ok": true
+  },
+  "v020_en": {
+   "mtime": 1796837650.5419629,
+   "seconds": 3.52,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 209,
+   "ok": true
+  },
+  "v021_ja": {
+   "mtime": 1796836932.2282798,
+   "seconds": 6.08,
+   "heard": "こんにちは私はクロードと言います 今日は私が学校をご案内しますね",
+   "match": 0.968,
+   "f0": 346,
+   "ok": true
+  },
+  "v021_en": {
+   "mtime": 1796837673.8487327,
+   "seconds": 3.84,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 357,
+   "ok": true
+  },
+  "v022_ja": {
+   "mtime": 1796836932.2644975,
+   "seconds": 5.86,
+   "heard": "こんにちは私はクロードと言います今日は私が学校をご案内しますね",
+   "match": 0.968,
+   "f0": 315,
+   "ok": true
+  },
+  "v022_en": {
+   "mtime": 1796837673.872608,
+   "seconds": 5.12,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 334,
+   "ok": true
+  },
+  "v023_ja": {
+   "mtime": 1796836932.2967434,
+   "seconds": 5.28,
+   "heard": "こんにちは。私はクロードと言います。今日は私が学校をご案内しますね。",
+   "match": 0.968,
+   "f0": 317,
+   "ok": true
+  },
+  "v023_en": {
+   "mtime": 1796837673.902729,
+   "seconds": 4.16,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 310,
+   "ok": true
+  },
+  "v024_ja": {
+   "mtime": 1796836932.3282766,
+   "seconds": 5.76,
+   "heard": "こんにちは私はクロードと言います 今日は私が学校をご案内しますね",
+   "match": 0.968,
+   "f0": 304,
+   "ok": true
+  },
+  "v024_en": {
+   "mtime": 1796837673.928822,
+   "seconds": 3.6,
+   "heard": "Hello, my name is Claude. Today let me show you around the campus.",
+   "match": 1.0,
+   "f0": 372,
+   "ok": true
+  },
+  "v025_ja": {
+   "mtime": 1796836961.481699,
+   "seconds": 6.09,
+   "heard": "こんにちは私はクロードと言います 今日は私が学校をご案内しますね",
+   "match": 0.968,
+   "f0": 325,
+   "ok": true
+  },
+  "v025_en": {
+   "mtime": 1796837694.5583837,
+   "seconds": 4.09,
+   "heard": "Hello, my name is Claude. Today let me show you around the campus.",
+   "match": 1.0,
+   "f0": 326,
+   "ok": true
+  },
+  "v026_ja": {
+   "mtime": 1796836961.5149634,
+   "seconds": 5.85,
+   "heard": "こんにちは私はクロードと言います 今日は私が学校をご案内しますね",
+   "match": 0.968,
+   "f0": 330,
+   "ok": true
+  },
+  "v026_en": {
+   "mtime": 1796837694.5844026,
+   "seconds": 4.4,
+   "heard": "Hello, my name is Claude. Today let me show you around the campus.",
+   "match": 1.0,
+   "f0": 338,
+   "ok": true
+  },
+  "v027_ja": {
+   "mtime": 1796836961.546604,
+   "seconds": 5.61,
+   "heard": "こんにちは私はクロードと言います 今日は私が学校をご案内しますね",
+   "match": 0.968,
+   "f0": 343,
+   "ok": true
+  },
+  "v027_en": {
+   "mtime": 1796837694.612034,
+   "seconds": 4.24,
+   "heard": "Hello! My name is Claude today. Let me show you around the campus.",
+   "match": 1.0,
+   "f0": 466,
+   "ok": true
+  },
+  "v028_ja": {
+   "mtime": 1796836961.57941,
+   "seconds": 5.88,
+   "heard": "こんにちは私はクロードと言います 今日は私が学校をご案内しますね",
+   "match": 0.968,
+   "f0": 320,
+   "ok": true
+  },
+  "v028_en": {
+   "mtime": 1796837694.6419249,
+   "seconds": 3.92,
+   "heard": "Hello, my name is Claude today. Let me show you around the campus.",
+   "match": 1.0,
+   "f0": 329,
+   "ok": true
+  },
+  "v029_ja": {
+   "mtime": 1796836989.8738034,
+   "seconds": 5.33,
+   "heard": "こんにちは私はクロードと言います今日は私が学校をご案内しますね",
+   "match": 0.968,
+   "f0": 378,
+   "ok": true
+  },
+  "v029_en": {
+   "mtime": 1796837718.5121255,
+   "seconds": 3.6,
+   "heard": "Hello, my name is Claude. Today let me show you around the campus.",
+   "match": 1.0,
+   "f0": 268,
+   "ok": true
+  },
+  "v030_ja": {
+   "mtime": 1796836989.90563,
+   "seconds": 5.84,
+   "heard": "こんにちは私はクロードと言います 今日は私が学校をご案内しますね",
+   "match": 0.968,
+   "f0": 304,
+   "ok": true
+  },
+  "v030_en": {
+   "mtime": 1796837718.5364668,
+   "seconds": 4.48,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 316,
+   "ok": true
+  },
+  "v031_ja": {
+   "mtime": 1796836989.9435608,
+   "seconds": 5.84,
+   "heard": "こんにちは。私はクロードと言います。今日は私が学校をご案内しますね。",
+   "match": 0.968,
+   "f0": 336,
+   "ok": true
+  },
+  "v031_en": {
+   "mtime": 1796837718.5628712,
+   "seconds": 4.64,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 329,
+   "ok": true
+  },
+  "v032_ja": {
+   "mtime": 1796836989.9817622,
+   "seconds": 6.02,
+   "heard": "こんにちは。私はクロードと言います。今日は私が学校をご案内しますね。",
+   "match": 0.968,
+   "f0": 337,
+   "ok": true
+  },
+  "v032_en": {
+   "mtime": 1796837718.5921202,
+   "seconds": 5.28,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 350,
+   "ok": true
+  },
+  "v033_ja": {
+   "mtime": 1796837022.7326922,
+   "seconds": 5.8,
+   "heard": "こんにちは私はクロードと言います 今日は私が学校をご案内しますね",
+   "match": 0.968,
+   "f0": 286,
+   "ok": true
+  },
+  "v033_en": {
+   "mtime": 1796837746.4379067,
+   "seconds": 4.88,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 316,
+   "ok": true
+  },
+  "v034_ja": {
+   "mtime": 1796837022.7675583,
+   "seconds": 6.15,
+   "heard": "こんにちは私はクロードと言います 今日は私が学校をご案内しますね",
+   "match": 0.968,
+   "f0": 292,
+   "ok": true
+  },
+  "v034_en": {
+   "mtime": 1796837746.4649866,
+   "seconds": 4.96,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 311,
+   "ok": true
+  },
+  "v035_ja": {
+   "mtime": 1796837022.800375,
+   "seconds": 6.18,
+   "heard": "こんにちは私はクロードと言います 今日は私が学校をご案内しますね",
+   "match": 0.968,
+   "f0": 311,
+   "ok": true
+  },
+  "v035_en": {
+   "mtime": 1796837746.495902,
+   "seconds": 5.19,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 358,
+   "ok": true
+  },
+  "v036_ja": {
+   "mtime": 1796837022.8376284,
+   "seconds": 6.61,
+   "heard": "こんにちは。私はクロードと言います。今日は私が学校をご案内しますね。",
+   "match": 0.968,
+   "f0": 339,
+   "ok": true
+  },
+  "v036_en": {
+   "mtime": 1796837746.5310564,
+   "seconds": 5.81,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 346,
+   "ok": true
+  },
+  "v037_ja": {
+   "mtime": 1796837055.331699,
+   "seconds": 6.34,
+   "heard": "こんにちは。私はクロードと言います。今日は私が学校をご案内しますね。",
+   "match": 0.968,
+   "f0": 334,
+   "ok": true
+  },
+  "v037_en": {
+   "mtime": 1796837769.4088302,
+   "seconds": 4.64,
+   "heard": "Hello, my name is Claude. Today let me show you around the campus.",
+   "match": 1.0,
+   "f0": 368,
+   "ok": true
+  },
+  "v038_ja": {
+   "mtime": 1796837055.364905,
+   "seconds": 6.23,
+   "heard": "こんにちは。私はクロードと言います。今日は私が学校をご案内しますね。",
+   "match": 0.968,
+   "f0": 310,
+   "ok": true
+  },
+  "v038_en": {
+   "mtime": 1796837769.4372518,
+   "seconds": 3.92,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 316,
+   "ok": true
+  },
+  "v039_ja": {
+   "mtime": 1796837055.399657,
+   "seconds": 6.25,
+   "heard": "こんにちは。私はクロードと言います。今日は私が学校をご案内しますね。",
+   "match": 0.968,
+   "f0": 322,
+   "ok": true
+  },
+  "v039_en": {
+   "mtime": 1796837769.4646175,
+   "seconds": 4.64,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 321,
+   "ok": true
+  },
+  "v040_ja": {
+   "mtime": 1796837055.4329395,
+   "seconds": 5.97,
+   "heard": "こんにちは。私はクロードと言います。今日は私が学校をご案内しますね。",
+   "match": 0.968,
+   "f0": 353,
+   "ok": true
+  },
+  "v040_en": {
+   "mtime": 1796837769.4958236,
+   "seconds": 4.62,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 288,
+   "ok": true
+  },
+  "v041_ja": {
+   "mtime": 1796837089.663912,
+   "seconds": 6.15,
+   "heard": "こんにちは。私はクロードと言います。今日は私が学校をご案内しますね。",
+   "match": 0.968,
+   "f0": 268,
+   "ok": true
+  },
+  "v041_en": {
+   "mtime": 1796837795.7870605,
+   "seconds": 4.72,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 266,
+   "ok": true
+  },
+  "v042_ja": {
+   "mtime": 1796837089.7020698,
+   "seconds": 6.79,
+   "heard": "こんにちは。私はクロードと言います。今日は私が学校をご案内しますね。",
+   "match": 0.968,
+   "f0": 306,
+   "ok": true
+  },
+  "v042_en": {
+   "mtime": 1796837795.813305,
+   "seconds": 5.52,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 298,
+   "ok": true
+  },
+  "v043_ja": {
+   "mtime": 1796837089.7407143,
+   "seconds": 6.76,
+   "heard": "こんにちは。私はクロードと言います。今日は私が学校をご案内しますね。",
+   "match": 0.968,
+   "f0": 224,
+   "ok": true
+  },
+  "v043_en": {
+   "mtime": 1796837795.843688,
+   "seconds": 4.95,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 215,
+   "ok": true
+  },
+  "v044_ja": {
+   "mtime": 1796837089.7790086,
+   "seconds": 6.02,
+   "heard": "こんにちは。私はクロードと言います。今日は私が学校をご案内しますね。",
+   "match": 0.968,
+   "f0": 258,
+   "ok": true
+  },
+  "v044_en": {
+   "mtime": 1796837795.8734396,
+   "seconds": 4.0,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 232,
+   "ok": true
+  },
+  "v045_ja": {
+   "mtime": 1796837120.764992,
+   "seconds": 5.98,
+   "heard": "こんにちは私はクロードと言います 今日は私が学校をご案内しますね",
+   "match": 0.968,
+   "f0": 254,
+   "ok": true
+  },
+  "v045_en": {
+   "mtime": 1796837824.4874516,
+   "seconds": 4.4,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 233,
+   "ok": true
+  },
+  "v046_ja": {
+   "mtime": 1796837120.7972152,
+   "seconds": 6.19,
+   "heard": "こんにちは。私はクロードと言います。今日は私が学校をご案内しますね。",
+   "match": 0.968,
+   "f0": 304,
+   "ok": true
+  },
+  "v046_en": {
+   "mtime": 1796837824.5148084,
+   "seconds": 6.17,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 292,
+   "ok": true
+  },
+  "v047_ja": {
+   "mtime": 1796837120.82969,
+   "seconds": 5.79,
+   "heard": "こんにちは私はクロードと言います今日は私が学校をご案内しますね",
+   "match": 0.968,
+   "f0": 256,
+   "ok": true
+  },
+  "v047_en": {
+   "mtime": 1796837824.54995,
+   "seconds": 4.08,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 247,
+   "ok": true
+  },
+  "v048_ja": {
+   "mtime": 1796837120.8660505,
+   "seconds": 6.26,
+   "heard": "こんにちは。私はクロードと言います。今日は私が学校をご案内しますね。",
+   "match": 0.968,
+   "f0": 274,
+   "ok": true
+  },
+  "v048_en": {
+   "mtime": 1796837824.5734193,
+   "seconds": 3.92,
+   "heard": "Hello, my name is Claude today. Let me show you around the campus.",
+   "match": 1.0,
+   "f0": 303,
+   "ok": true
+  },
+  "v049_ja": {
+   "mtime": 1796837151.8455932,
+   "seconds": 6.65,
+   "heard": "こんにちは。私はクロードと言います。今日は私が学校をご案内しますね。",
+   "match": 0.968,
+   "f0": 296,
+   "ok": true
+  },
+  "v049_en": {
+   "mtime": 1796837849.6552992,
+   "seconds": 5.6,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 275,
+   "ok": true
+  },
+  "v050_ja": {
+   "mtime": 1796837151.882721,
+   "seconds": 6.15,
+   "heard": "こんにちは私はクロードと言います 今日は私が学校をご案内しますね",
+   "match": 0.968,
+   "f0": 285,
+   "ok": true
+  },
+  "v050_en": {
+   "mtime": 1796837849.6937134,
+   "seconds": 4.47,
+   "heard": "Hello, my name is Claude. Today let me show you around the campus.",
+   "match": 1.0,
+   "f0": 268,
+   "ok": true
+  },
+  "v051_ja": {
+   "mtime": 1796837151.91917,
+   "seconds": 5.77,
+   "heard": "こんにちは私はクロードと言います 今日は私が学校をご案内しますね",
+   "match": 0.968,
+   "f0": 218,
+   "ok": true
+  },
+  "v051_en": {
+   "mtime": 1796837849.7240896,
+   "seconds": 4.08,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 213,
+   "ok": true
+  },
+  "v052_ja": {
+   "mtime": 1796837151.9573338,
+   "seconds": 6.32,
+   "heard": "こんにちは。私はクロードと言います。 今日は私が学校をご案内しますね。",
+   "match": 0.968,
+   "f0": 228,
+   "ok": true
+  },
+  "v052_en": {
+   "mtime": 1796837849.7520425,
+   "seconds": 4.4,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 223,
+   "ok": true
+  },
+  "v053_ja": {
+   "mtime": 1796837186.722395,
+   "seconds": 6.34,
+   "heard": "こんにちは。私はクロードと言います。今日は私が学校をご案内しますね。",
+   "match": 0.968,
+   "f0": 224,
+   "ok": true
+  },
+  "v053_en": {
+   "mtime": 1796837876.541368,
+   "seconds": 4.0,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 203,
+   "ok": true
+  },
+  "v054_ja": {
+   "mtime": 1796837186.7568192,
+   "seconds": 6.98,
+   "heard": "こんにちは。私はクロードと言います。今日は私が学校をご案内しますね。",
+   "match": 0.968,
+   "f0": 251,
+   "ok": true
+  },
+  "v054_en": {
+   "mtime": 1796837876.568745,
+   "seconds": 4.4,
+   "heard": "Hello, my name is Claude. Today let me show you around the campus.",
+   "match": 1.0,
+   "f0": 271,
+   "ok": true
+  },
+  "v055_ja": {
+   "mtime": 1796837186.7986884,
+   "seconds": 5.66,
+   "heard": "こんにちは。私はクロードと言います。今日は私が学校をご案内しますね。",
+   "match": 0.968,
+   "f0": 277,
+   "ok": true
+  },
+  "v055_en": {
+   "mtime": 1796837876.5972717,
+   "seconds": 4.16,
+   "heard": "Hello, my name is Claude. Today let me show you around the campus.",
+   "match": 1.0,
+   "f0": 284,
+   "ok": true
+  },
+  "v056_ja": {
+   "mtime": 1796837186.8350549,
+   "seconds": 6.3,
+   "heard": "こんにちは。私はクロードと言います。今日は私が学校をご案内しますね。",
+   "match": 0.968,
+   "f0": 237,
+   "ok": true
+  },
+  "v056_en": {
+   "mtime": 1796837876.6227634,
+   "seconds": 5.27,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 225,
+   "ok": true
+  },
+  "v057_ja": {
+   "mtime": 1796837220.4232855,
+   "seconds": 6.31,
+   "heard": "こんにちは。私はクロードと言います。今日は私が学校をご案内しますね。",
+   "match": 0.968,
+   "f0": 264,
+   "ok": true
+  },
+  "v057_en": {
+   "mtime": 1796837898.337688,
+   "seconds": 4.8,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 275,
+   "ok": true
+  },
+  "v058_ja": {
+   "mtime": 1796837220.46275,
+   "seconds": 7.13,
+   "heard": "こんにちは。私はクロードと言います。今日は私が学校をご案内しますね。",
+   "match": 0.968,
+   "f0": 196,
+   "ok": true
+  },
+  "v058_en": {
+   "mtime": 1796837898.3658466,
+   "seconds": 4.4,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 202,
+   "ok": true
+  },
+  "v059_ja": {
+   "mtime": 1796837220.5060656,
+   "seconds": 5.72,
+   "heard": "こんにちは私はクロードと言います 今日は私が学校をご案内しますね",
+   "match": 0.968,
+   "f0": 281,
+   "ok": true
+  },
+  "v059_en": {
+   "mtime": 1796837898.3942595,
+   "seconds": 4.5,
+   "heard": "Hello, my name is Claude. Today let me show you around the campus.",
+   "match": 1.0,
+   "f0": 274,
+   "ok": true
+  },
+  "v060_ja": {
+   "mtime": 1796837220.5446074,
+   "seconds": 5.76,
+   "heard": "こんにちは私はクロードと言います 今日は私が学校をご案内しますね",
+   "match": 0.968,
+   "f0": 240,
+   "ok": true
+  },
+  "v060_en": {
+   "mtime": 1796837898.4221702,
+   "seconds": 3.92,
+   "heard": "Hello, my name is Claude. Today let me show you around the campus.",
+   "match": 1.0,
+   "f0": 224,
+   "ok": true
+  },
+  "v061_ja": {
+   "mtime": 1796837248.708347,
+   "seconds": 5.58,
+   "heard": "こんにちは私はクロードと言います 今日は私が学校をご案内しますね",
+   "match": 0.968,
+   "f0": 305,
+   "ok": true
+  },
+  "v061_en": {
+   "mtime": 1796837920.337525,
+   "seconds": 4.4,
+   "heard": "Hello! My name is Claude. Today let me show you around the campus.",
+   "match": 1.0,
+   "f0": 303,
+   "ok": true
+  },
+  "v062_ja": {
+   "mtime": 1796837248.7412238,
+   "seconds": 5.84,
+   "heard": "こんにちは。私はクロードと言います。 今日は私が学校をご案内しますね。",
+   "match": 0.968,
+   "f0": 217,
+   "ok": true
+  },
+  "v062_en": {
+   "mtime": 1796837920.367406,
+   "seconds": 4.16,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 218,
+   "ok": true
+  },
+  "v063_ja": {
+   "mtime": 1796837248.7760618,
+   "seconds": 5.45,
+   "heard": "こんにちは私はクロードと言います 今日は私が学校をご案内しますね",
+   "match": 0.968,
+   "f0": 364,
+   "ok": true
+  },
+  "v063_en": {
+   "mtime": 1796837920.3929524,
+   "seconds": 4.42,
+   "heard": "Hello, my name is Claude. Today let me show you around the campus.",
+   "match": 1.0,
+   "f0": 273,
+   "ok": true
+  },
+  "v064_ja": {
+   "mtime": 1796837248.8092287,
+   "seconds": 5.69,
+   "heard": "こんにちは私はクロードと言います 今日は私が学校をご案内しますね",
+   "match": 0.968,
+   "f0": 387,
+   "ok": true
+  },
+  "v064_en": {
+   "mtime": 1796837920.4217222,
+   "seconds": 3.76,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 360,
+   "ok": true
+  },
+  "v065_ja": {
+   "mtime": 1796837279.7689292,
+   "seconds": 5.9,
+   "heard": "こんにちは私はクロードと言います 今日は私が学校をご案内しますね",
+   "match": 0.968,
+   "f0": 313,
+   "ok": true
+  },
+  "v065_en": {
+   "mtime": 1796837945.087122,
+   "seconds": 5.16,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 345,
+   "ok": true
+  },
+  "v066_ja": {
+   "mtime": 1796837279.8047836,
+   "seconds": 6.73,
+   "heard": "こんにちは。私はクロードと言います。今日は私が学校をご案内しますね。",
+   "match": 0.968,
+   "f0": 174,
+   "ok": true
+  },
+  "v066_en": {
+   "mtime": 1796837945.1159246,
+   "seconds": 4.32,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 169,
+   "ok": true
+  },
+  "v067_ja": {
+   "mtime": 1796837279.8429966,
+   "seconds": 5.68,
+   "heard": "こんにちは。私はクロードと言います。今日は私が学校をご案内しますね。",
+   "match": 0.968,
+   "f0": 274,
+   "ok": true
+  },
+  "v067_en": {
+   "mtime": 1796837945.1420417,
+   "seconds": 4.24,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 235,
+   "ok": true
+  },
+  "v068_ja": {
+   "mtime": 1796837279.8775873,
+   "seconds": 5.61,
+   "heard": "こんにちは私はクロードと言います 今日は私が学校をご案内しますね",
+   "match": 0.968,
+   "f0": 278,
+   "ok": true
+  },
+  "v068_en": {
+   "mtime": 1796837945.168326,
+   "seconds": 4.48,
+   "heard": "Hello, my name is Claude. Today let me show you around the campus.",
+   "match": 1.0,
+   "f0": 299,
+   "ok": true
+  },
+  "v069_ja": {
+   "mtime": 1796837308.6578808,
+   "seconds": 5.78,
+   "heard": "こんにちは私はクロードと言います 今日は私が学校をご案内しますね",
+   "match": 0.968,
+   "f0": 328,
+   "ok": true
+  },
+  "v069_en": {
+   "mtime": 1796837969.2456877,
+   "seconds": 4.67,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 333,
+   "ok": true
+  },
+  "v070_ja": {
+   "mtime": 1796837308.6956015,
+   "seconds": 5.85,
+   "heard": "こんにちは私はクロードと言います 今日は私が学校をご案内しますね",
+   "match": 0.968,
+   "f0": 292,
+   "ok": true
+  },
+  "v070_en": {
+   "mtime": 1796837969.2758636,
+   "seconds": 4.95,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 306,
+   "ok": true
+  },
+  "v071_ja": {
+   "mtime": 1796837308.7275164,
+   "seconds": 5.69,
+   "heard": "こんにちは私はクロードと言います 今日は私が学校をご案内しますね",
+   "match": 0.968,
+   "f0": 210,
+   "ok": true
+  },
+  "v071_en": {
+   "mtime": 1796837969.3063686,
+   "seconds": 3.84,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 175,
+   "ok": true
+  },
+  "v072_ja": {
+   "mtime": 1796837308.75933,
+   "seconds": 5.56,
+   "heard": "こんにちは私はクロードと言います 今日は私が学校をご案内しますね",
+   "match": 0.968,
+   "f0": 177,
+   "ok": true
+  },
+  "v072_en": {
+   "mtime": 1796837969.3378625,
+   "seconds": 4.43,
+   "heard": "Hello, my name is Claude. Today let me show you around the campus.",
+   "match": 1.0,
+   "f0": 169,
+   "ok": true
+  },
+  "v073_ja": {
+   "mtime": 1796837337.1968122,
+   "seconds": 5.75,
+   "heard": "こんにちは。私はクロードと言います。今日は私が学校をご案内しますね。",
+   "match": 0.968,
+   "f0": 197,
+   "ok": true
+  },
+  "v073_en": {
+   "mtime": 1796837991.4925783,
+   "seconds": 4.0,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 166,
+   "ok": true
+  },
+  "v074_ja": {
+   "mtime": 1796837337.2337978,
+   "seconds": 6.4,
+   "heard": "こんにちは。私はクロードと言います。今日は私が学校をご案内しますね。",
+   "match": 0.968,
+   "f0": 191,
+   "ok": true
+  },
+  "v074_en": {
+   "mtime": 1796837991.515788,
+   "seconds": 3.6,
+   "heard": "Hello, my name is Claude. Today let me show you around the campus.",
+   "match": 1.0,
+   "f0": 188,
+   "ok": true
+  },
+  "v075_ja": {
+   "mtime": 1796837337.2731814,
+   "seconds": 5.68,
+   "heard": "こんにちは私はクロードと言います 今日は私が学校をご案内しますね",
+   "match": 0.968,
+   "f0": 195,
+   "ok": true
+  },
+  "v075_en": {
+   "mtime": 1796837991.5389607,
+   "seconds": 3.28,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 194,
+   "ok": true
+  },
+  "v076_ja": {
+   "mtime": 1796837337.3076496,
+   "seconds": 6.16,
+   "heard": "こんにちは私はクロードと言います 今日は私が学校をご案内しますね",
+   "match": 0.968,
+   "f0": 240,
+   "ok": true
+  },
+  "v076_en": {
+   "mtime": 1796837991.5611646,
+   "seconds": 4.55,
+   "heard": "Hello, my name is Claude. Today let me show you around the campus.",
+   "match": 1.0,
+   "f0": 239,
+   "ok": true
+  },
+  "v077_ja": {
+   "mtime": 1796837368.67897,
+   "seconds": 6.12,
+   "heard": "こんにちは。私はクロードと言います。今日は私が学校をご案内しますね。",
+   "match": 0.968,
+   "f0": 187,
+   "ok": true
+  },
+  "v077_en": {
+   "mtime": 1796838013.5327723,
+   "seconds": 4.32,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 163,
+   "ok": true
+  },
+  "v078_ja": {
+   "mtime": 1796837368.7101538,
+   "seconds": 5.78,
+   "heard": "こんにちは私はクロードと言います 今日は私が学校をご案内しますね",
+   "match": 0.968,
+   "f0": 281,
+   "ok": true
+  },
+  "v078_en": {
+   "mtime": 1796838013.5591595,
+   "seconds": 4.27,
+   "heard": "Hello, my name is Claude. Today let me show you around the campus.",
+   "match": 1.0,
+   "f0": 215,
+   "ok": true
+  },
+  "v079_ja": {
+   "mtime": 1796837368.744363,
+   "seconds": 6.45,
+   "heard": "こんにちは。私はクロードと言います。今日は私が学校をご案内しますね。",
+   "match": 0.968,
+   "f0": 206,
+   "ok": true
+  },
+  "v079_en": {
+   "mtime": 1796838013.587226,
+   "seconds": 4.8,
+   "heard": "Hello, my name is Claude. Today let me show you around the campus.",
+   "match": 1.0,
+   "f0": 193,
+   "ok": true
+  },
+  "v080_ja": {
+   "mtime": 1796837368.7797165,
+   "seconds": 5.61,
+   "heard": "こんにちは。私はクロードと言います。 今日は私が学校をご案内しますね。",
+   "match": 0.968,
+   "f0": 225,
+   "ok": true
+  },
+  "v080_en": {
+   "mtime": 1796838013.6153967,
+   "seconds": 3.92,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 203,
+   "ok": true
+  },
+  "v081_ja": {
+   "mtime": 1796837400.3624141,
+   "seconds": 5.45,
+   "heard": "こんにちは私はクロードと言います 今日は私が学校をご案内しますね",
+   "match": 0.968,
+   "f0": 269,
+   "ok": true
+  },
+  "v081_en": {
+   "mtime": 1796838037.2075932,
+   "seconds": 4.14,
+   "heard": "Hello, my name is Claude. Today let me show you around the campus.",
+   "match": 1.0,
+   "f0": 254,
+   "ok": true
+  },
+  "v082_ja": {
+   "mtime": 1796837400.3918216,
+   "seconds": 5.28,
+   "heard": "こんにちは私はクロードと言います 今日は私が学校をご案内しますね",
+   "match": 0.968,
+   "f0": 295,
+   "ok": true
+  },
+  "v082_en": {
+   "mtime": 1796838037.2310605,
+   "seconds": 4.62,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 256,
+   "ok": true
+  },
+  "v083_ja": {
+   "mtime": 1796837400.4246342,
+   "seconds": 6.3,
+   "heard": "こんにちは。私はクロードと言います。今日は私が学校をご案内しますね。",
+   "match": 0.968,
+   "f0": 261,
+   "ok": true
+  },
+  "v083_en": {
+   "mtime": 1796838037.2591412,
+   "seconds": 4.54,
+   "heard": "Hello! My name is Claude. Today let me show you around the campus.",
+   "match": 1.0,
+   "f0": 303,
+   "ok": true
+  },
+  "v084_ja": {
+   "mtime": 1796837400.4579616,
+   "seconds": 6.19,
+   "heard": "こんにちは。私はクロードと言います。今日は私が学校をご案内しますね。",
+   "match": 0.968,
+   "f0": 127,
+   "ok": true
+  },
+  "v084_en": {
+   "mtime": 1796838037.2857556,
+   "seconds": 4.26,
+   "heard": "Hello, my name is Claude. Today let me show you around the campus.",
+   "match": 1.0,
+   "f0": 130,
+   "ok": true
+  },
+  "v085_ja": {
+   "mtime": 1796837427.6654599,
+   "seconds": 5.55,
+   "heard": "こんにちは、私はクロードと言います。今日は、私が学校をご案内しますね。",
+   "match": 0.968,
+   "f0": 190,
+   "ok": true
+  },
+  "v085_en": {
+   "mtime": 1796838057.9063995,
+   "seconds": 4.24,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 186,
+   "ok": true
+  },
+  "v086_ja": {
+   "mtime": 1796837427.6980584,
+   "seconds": 5.23,
+   "heard": "こんにちは私はクロードと言います 今日は私が学校をご案内しますね",
+   "match": 0.968,
+   "f0": 160,
+   "ok": true
+  },
+  "v086_en": {
+   "mtime": 1796838057.9315553,
+   "seconds": 3.76,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 155,
+   "ok": true
+  },
+  "v087_ja": {
+   "mtime": 1796837427.729986,
+   "seconds": 5.61,
+   "heard": "こんにちは 私はクロードと言います 今日は私が学校をご案内しますね",
+   "match": 0.968,
+   "f0": 135,
+   "ok": true
+  },
+  "v087_en": {
+   "mtime": 1796838057.9586184,
+   "seconds": 4.32,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 131,
+   "ok": true
+  },
+  "v088_ja": {
+   "mtime": 1796837427.761514,
+   "seconds": 5.69,
+   "heard": "こんにちは。私はクロードと言います。 今日は私が学校をご案内しますね。",
+   "match": 0.968,
+   "f0": 125,
+   "ok": true
+  },
+  "v088_en": {
+   "mtime": 1796838057.9854748,
+   "seconds": 3.52,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 99,
+   "ok": true
+  },
+  "v089_ja": {
+   "mtime": 1796837458.2620647,
+   "seconds": 5.36,
+   "heard": "こんにちは、私はクロードと言います。今日は私が学校をご案内しますね。",
+   "match": 0.968,
+   "f0": 235,
+   "ok": true
+  },
+  "v089_en": {
+   "mtime": 1796838079.4183486,
+   "seconds": 4.0,
+   "heard": "Hello, my name is Claude. Today let me show you around the campus.",
+   "match": 1.0,
+   "f0": 230,
+   "ok": true
+  },
+  "v090_ja": {
+   "mtime": 1796837458.294208,
+   "seconds": 5.92,
+   "heard": "こんにちは。私はクロードと言います。今日は私が学校をご案内しますね。",
+   "match": 0.968,
+   "f0": 114,
+   "ok": true
+  },
+  "v090_en": {
+   "mtime": 1796838079.4422798,
+   "seconds": 3.76,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 104,
+   "ok": true
+  },
+  "v091_ja": {
+   "mtime": 1796837458.3312283,
+   "seconds": 6.32,
+   "heard": "こんにちは私はクロードと言います 今日は私が学校をご案内しますね",
+   "match": 0.968,
+   "f0": 255,
+   "ok": true
+  },
+  "v091_en": {
+   "mtime": 1796838079.4683776,
+   "seconds": 4.64,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 258,
+   "ok": true
+  },
+  "v092_ja": {
+   "mtime": 1796837458.367065,
+   "seconds": 5.99,
+   "heard": "こんにちは私はクロードと言います 今日は私が学校をご案内しますね",
+   "match": 0.968,
+   "f0": 238,
+   "ok": true
+  },
+  "v092_en": {
+   "mtime": 1796838079.4945686,
+   "seconds": 3.92,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 203,
+   "ok": true
+  },
+  "v093_ja": {
+   "mtime": 1796837488.984648,
+   "seconds": 6.13,
+   "heard": "こんにちは。私はクロードと言います。今日は私が学校をご案内しますね。",
+   "match": 0.968,
+   "f0": 341,
+   "ok": true
+  },
+  "v093_en": {
+   "mtime": 1796838101.3745327,
+   "seconds": 4.51,
+   "heard": "Hello, my name is Claude. Today let me show you around the campus.",
+   "match": 1.0,
+   "f0": 344,
+   "ok": true
+  },
+  "v094_ja": {
+   "mtime": 1796837489.0230534,
+   "seconds": 6.48,
+   "heard": "こんにちは。私はクロードと言います。今日は私が学校をご案内しますね。",
+   "match": 0.968,
+   "f0": 276,
+   "ok": true
+  },
+  "v094_en": {
+   "mtime": 1796838101.3998795,
+   "seconds": 4.64,
+   "heard": "Hello, my name is Claude. Today let me show you around the campus.",
+   "match": 1.0,
+   "f0": 255,
+   "ok": true
+  },
+  "v095_ja": {
+   "mtime": 1796837489.0591347,
+   "seconds": 6.25,
+   "heard": "こんにちは。私はクロードと言います。今日は私が学校をご案内しますね。",
+   "match": 0.968,
+   "f0": 255,
+   "ok": true
+  },
+  "v095_en": {
+   "mtime": 1796838101.425334,
+   "seconds": 4.32,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 230,
+   "ok": true
+  },
+  "v096_ja": {
+   "mtime": 1796837489.0941699,
+   "seconds": 6.22,
+   "heard": "こんにちは。私はクロードと言います。今日は私が学校をご案内しますね。",
+   "match": 0.968,
+   "f0": 221,
+   "ok": true
+  },
+  "v096_en": {
+   "mtime": 1796838101.4512074,
+   "seconds": 4.48,
+   "heard": "Hello, my name is Claude. Today let me show you around the campus.",
+   "match": 1.0,
+   "f0": 219,
+   "ok": true
+  },
+  "v097_ja": {
+   "mtime": 1796837523.4291925,
+   "seconds": 5.9,
+   "heard": "こんにちは。私はクロードと言います。今日は私が学校をご案内しますね。",
+   "match": 0.968,
+   "f0": 296,
+   "ok": true
+  },
+  "v097_en": {
+   "mtime": 1796838126.8710246,
+   "seconds": 5.12,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 320,
+   "ok": true
+  },
+  "v098_ja": {
+   "mtime": 1796837523.465397,
+   "seconds": 6.45,
+   "heard": "こんにちは私はクロードと言います 今日は私が学校をご案内しますね",
+   "match": 0.968,
+   "f0": 253,
+   "ok": true
+  },
+  "v098_en": {
+   "mtime": 1796838126.9030807,
+   "seconds": 5.52,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 244,
+   "ok": true
+  },
+  "v099_ja": {
+   "mtime": 1796837523.5040267,
+   "seconds": 7.24,
+   "heard": "こんにちは。私はクロードと言います。今日は私が学校をご案内しますね。",
+   "match": 0.968,
+   "f0": 309,
+   "ok": true
+  },
+  "v099_en": {
+   "mtime": 1796838126.9401698,
+   "seconds": 4.88,
+   "heard": "Hello, my name is Claude. Today, let me show you around the campus.",
+   "match": 1.0,
+   "f0": 292,
+   "ok": true
+  },
+  "v100_ja": {
+   "mtime": 1796837523.551442,
+   "seconds": 6.16,
+   "heard": "こんにちは。私はクロードと言います。今日は私が学校をご案内しますね。",
+   "match": 0.968,
+   "f0": 216,
+   "ok": true
+  },
+  "v100_en": {
+   "mtime": 1796838126.974044,
+   "seconds": 4.16,
+   "heard": "Hello, my name is Claude. Today let me show you around the campus.",
+   "match": 1.0,
+   "f0": 202,
+   "ok": true
+  }
+ },
+ "voices": {
+  "v001": {
+   "cos_zh_ja": 0.881,
+   "cos_zh_en": 0.803,
+   "cos_ja_en": 0.855,
+   "nearest": [
+    {
+     "id": "v041",
+     "cos": 0.882
+    },
+    {
+     "id": "v044",
+     "cos": 0.859
+    },
+    {
+     "id": "v060",
+     "cos": 0.852
+    }
+   ]
+  },
+  "v002": {
+   "cos_zh_ja": 0.84,
+   "cos_zh_en": 0.786,
+   "cos_ja_en": 0.855,
+   "nearest": [
+    {
+     "id": "v096",
+     "cos": 0.857
+    },
+    {
+     "id": "v092",
+     "cos": 0.841
+    },
+    {
+     "id": "v066",
+     "cos": 0.815
+    }
+   ]
+  },
+  "v003": {
+   "cos_zh_ja": 0.896,
+   "cos_zh_en": 0.802,
+   "cos_ja_en": 0.86,
+   "nearest": [
+    {
+     "id": "v028",
+     "cos": 0.876
+    },
+    {
+     "id": "v004",
+     "cos": 0.869
+    },
+    {
+     "id": "v050",
+     "cos": 0.868
+    }
+   ]
+  },
+  "v004": {
+   "cos_zh_ja": 0.872,
+   "cos_zh_en": 0.788,
+   "cos_ja_en": 0.87,
+   "nearest": [
+    {
+     "id": "v049",
+     "cos": 0.887
+    },
+    {
+     "id": "v048",
+     "cos": 0.881
+    },
+    {
+     "id": "v003",
+     "cos": 0.869
+    }
+   ]
+  },
+  "v005": {
+   "cos_zh_ja": 0.787,
+   "cos_zh_en": 0.685,
+   "cos_ja_en": 0.88,
+   "nearest": [
+    {
+     "id": "v038",
+     "cos": 0.889
+    },
+    {
+     "id": "v028",
+     "cos": 0.885
+    },
+    {
+     "id": "v061",
+     "cos": 0.877
+    }
+   ]
+  },
+  "v006": {
+   "cos_zh_ja": 0.828,
+   "cos_zh_en": 0.77,
+   "cos_ja_en": 0.85,
+   "nearest": [
+    {
+     "id": "v052",
+     "cos": 0.795
+    },
+    {
+     "id": "v062",
+     "cos": 0.761
+    },
+    {
+     "id": "v058",
+     "cos": 0.76
+    }
+   ]
+  },
+  "v007": {
+   "cos_zh_ja": 0.816,
+   "cos_zh_en": 0.746,
+   "cos_ja_en": 0.857,
+   "nearest": [
+    {
+     "id": "v044",
+     "cos": 0.902
+    },
+    {
+     "id": "v049",
+     "cos": 0.894
+    },
+    {
+     "id": "v047",
+     "cos": 0.885
+    }
+   ]
+  },
+  "v008": {
+   "cos_zh_ja": 0.806,
+   "cos_zh_en": 0.752,
+   "cos_ja_en": 0.859,
+   "nearest": [
+    {
+     "id": "v007",
+     "cos": 0.885
+    },
+    {
+     "id": "v044",
+     "cos": 0.852
+    },
+    {
+     "id": "v091",
+     "cos": 0.838
+    }
+   ]
+  },
+  "v009": {
+   "cos_zh_ja": 0.843,
+   "cos_zh_en": 0.841,
+   "cos_ja_en": 0.85,
+   "nearest": [
+    {
+     "id": "v019",
+     "cos": 0.877
+    },
+    {
+     "id": "v012",
+     "cos": 0.876
+    },
+    {
+     "id": "v011",
+     "cos": 0.856
+    }
+   ]
+  },
+  "v010": {
+   "cos_zh_ja": 0.847,
+   "cos_zh_en": 0.794,
+   "cos_ja_en": 0.805,
+   "nearest": [
+    {
+     "id": "v039",
+     "cos": 0.871
+    },
+    {
+     "id": "v035",
+     "cos": 0.864
+    },
+    {
+     "id": "v021",
+     "cos": 0.854
+    }
+   ]
+  },
+  "v011": {
+   "cos_zh_ja": 0.872,
+   "cos_zh_en": 0.827,
+   "cos_ja_en": 0.869,
+   "nearest": [
+    {
+     "id": "v012",
+     "cos": 0.861
+    },
+    {
+     "id": "v013",
+     "cos": 0.861
+    },
+    {
+     "id": "v009",
+     "cos": 0.856
+    }
+   ]
+  },
+  "v012": {
+   "cos_zh_ja": 0.87,
+   "cos_zh_en": 0.793,
+   "cos_ja_en": 0.875,
+   "nearest": [
+    {
+     "id": "v100",
+     "cos": 0.906
+    },
+    {
+     "id": "v096",
+     "cos": 0.887
+    },
+    {
+     "id": "v013",
+     "cos": 0.881
+    }
+   ]
+  },
+  "v013": {
+   "cos_zh_ja": 0.853,
+   "cos_zh_en": 0.776,
+   "cos_ja_en": 0.844,
+   "nearest": [
+    {
+     "id": "v012",
+     "cos": 0.881
+    },
+    {
+     "id": "v079",
+     "cos": 0.868
+    },
+    {
+     "id": "v011",
+     "cos": 0.861
+    }
+   ]
+  },
+  "v014": {
+   "cos_zh_ja": 0.866,
+   "cos_zh_en": 0.78,
+   "cos_ja_en": 0.885,
+   "nearest": [
+    {
+     "id": "v045",
+     "cos": 0.868
+    },
+    {
+     "id": "v080",
+     "cos": 0.848
+    },
+    {
+     "id": "v041",
+     "cos": 0.841
+    }
+   ]
+  },
+  "v015": {
+   "cos_zh_ja": 0.836,
+   "cos_zh_en": 0.825,
+   "cos_ja_en": 0.878,
+   "nearest": [
+    {
+     "id": "v016",
+     "cos": 0.812
+    },
+    {
+     "id": "v058",
+     "cos": 0.812
+    },
+    {
+     "id": "v074",
+     "cos": 0.81
+    }
+   ]
+  },
+  "v016": {
+   "cos_zh_ja": 0.89,
+   "cos_zh_en": 0.784,
+   "cos_ja_en": 0.861,
+   "nearest": [
+    {
+     "id": "v079",
+     "cos": 0.859
+    },
+    {
+     "id": "v012",
+     "cos": 0.851
+    },
+    {
+     "id": "v073",
+     "cos": 0.849
+    }
+   ]
+  },
+  "v017": {
+   "cos_zh_ja": 0.804,
+   "cos_zh_en": 0.694,
+   "cos_ja_en": 0.783,
+   "nearest": [
+    {
+     "id": "v082",
+     "cos": 0.839
+    },
+    {
+     "id": "v062",
+     "cos": 0.797
+    },
+    {
+     "id": "v045",
+     "cos": 0.786
+    }
+   ]
+  },
+  "v018": {
+   "cos_zh_ja": 0.847,
+   "cos_zh_en": 0.732,
+   "cos_ja_en": 0.785,
+   "nearest": [
+    {
+     "id": "v077",
+     "cos": 0.85
+    },
+    {
+     "id": "v075",
+     "cos": 0.814
+    },
+    {
+     "id": "v052",
+     "cos": 0.81
+    }
+   ]
+  },
+  "v019": {
+   "cos_zh_ja": 0.879,
+   "cos_zh_en": 0.811,
+   "cos_ja_en": 0.867,
+   "nearest": [
+    {
+     "id": "v009",
+     "cos": 0.877
+    },
+    {
+     "id": "v011",
+     "cos": 0.847
+    },
+    {
+     "id": "v016",
+     "cos": 0.841
+    }
+   ]
+  },
+  "v020": {
+   "cos_zh_ja": 0.838,
+   "cos_zh_en": 0.807,
+   "cos_ja_en": 0.829,
+   "nearest": [
+    {
+     "id": "v009",
+     "cos": 0.847
+    },
+    {
+     "id": "v079",
+     "cos": 0.839
+    },
+    {
+     "id": "v019",
+     "cos": 0.833
+    }
+   ]
+  },
+  "v021": {
+   "cos_zh_ja": 0.814,
+   "cos_zh_en": 0.765,
+   "cos_ja_en": 0.808,
+   "nearest": [
+    {
+     "id": "v061",
+     "cos": 0.894
+    },
+    {
+     "id": "v039",
+     "cos": 0.892
+    },
+    {
+     "id": "v034",
+     "cos": 0.889
+    }
+   ]
+  },
+  "v022": {
+   "cos_zh_ja": 0.877,
+   "cos_zh_en": 0.787,
+   "cos_ja_en": 0.838,
+   "nearest": [
+    {
+     "id": "v027",
+     "cos": 0.867
+    },
+    {
+     "id": "v023",
+     "cos": 0.864
+    },
+    {
+     "id": "v093",
+     "cos": 0.86
+    }
+   ]
+  },
+  "v023": {
+   "cos_zh_ja": 0.849,
+   "cos_zh_en": 0.757,
+   "cos_ja_en": 0.859,
+   "nearest": [
+    {
+     "id": "v024",
+     "cos": 0.887
+    },
+    {
+     "id": "v027",
+     "cos": 0.882
+    },
+    {
+     "id": "v031",
+     "cos": 0.864
+    }
+   ]
+  },
+  "v024": {
+   "cos_zh_ja": 0.825,
+   "cos_zh_en": 0.759,
+   "cos_ja_en": 0.856,
+   "nearest": [
+    {
+     "id": "v063",
+     "cos": 0.889
+    },
+    {
+     "id": "v023",
+     "cos": 0.887
+    },
+    {
+     "id": "v097",
+     "cos": 0.876
+    }
+   ]
+  },
+  "v025": {
+   "cos_zh_ja": 0.854,
+   "cos_zh_en": 0.814,
+   "cos_ja_en": 0.831,
+   "nearest": [
+    {
+     "id": "v068",
+     "cos": 0.886
+    },
+    {
+     "id": "v039",
+     "cos": 0.885
+    },
+    {
+     "id": "v005",
+     "cos": 0.876
+    }
+   ]
+  },
+  "v026": {
+   "cos_zh_ja": 0.769,
+   "cos_zh_en": 0.811,
+   "cos_ja_en": 0.841,
+   "nearest": [
+    {
+     "id": "v021",
+     "cos": 0.869
+    },
+    {
+     "id": "v028",
+     "cos": 0.863
+    },
+    {
+     "id": "v034",
+     "cos": 0.86
+    }
+   ]
+  },
+  "v027": {
+   "cos_zh_ja": 0.862,
+   "cos_zh_en": 0.82,
+   "cos_ja_en": 0.832,
+   "nearest": [
+    {
+     "id": "v023",
+     "cos": 0.882
+    },
+    {
+     "id": "v022",
+     "cos": 0.867
+    },
+    {
+     "id": "v021",
+     "cos": 0.859
+    }
+   ]
+  },
+  "v028": {
+   "cos_zh_ja": 0.889,
+   "cos_zh_en": 0.791,
+   "cos_ja_en": 0.858,
+   "nearest": [
+    {
+     "id": "v005",
+     "cos": 0.885
+    },
+    {
+     "id": "v039",
+     "cos": 0.884
+    },
+    {
+     "id": "v097",
+     "cos": 0.883
+    }
+   ]
+  },
+  "v029": {
+   "cos_zh_ja": 0.821,
+   "cos_zh_en": 0.734,
+   "cos_ja_en": 0.805,
+   "nearest": [
+    {
+     "id": "v022",
+     "cos": 0.823
+    },
+    {
+     "id": "v031",
+     "cos": 0.818
+    },
+    {
+     "id": "v023",
+     "cos": 0.818
+    }
+   ]
+  },
+  "v030": {
+   "cos_zh_ja": 0.849,
+   "cos_zh_en": 0.676,
+   "cos_ja_en": 0.797,
+   "nearest": [
+    {
+     "id": "v082",
+     "cos": 0.846
+    },
+    {
+     "id": "v025",
+     "cos": 0.788
+    },
+    {
+     "id": "v068",
+     "cos": 0.787
+    }
+   ]
+  },
+  "v031": {
+   "cos_zh_ja": 0.863,
+   "cos_zh_en": 0.796,
+   "cos_ja_en": 0.835,
+   "nearest": [
+    {
+     "id": "v035",
+     "cos": 0.866
+    },
+    {
+     "id": "v023",
+     "cos": 0.864
+    },
+    {
+     "id": "v027",
+     "cos": 0.855
+    }
+   ]
+  },
+  "v032": {
+   "cos_zh_ja": 0.819,
+   "cos_zh_en": 0.881,
+   "cos_ja_en": 0.887,
+   "nearest": [
+    {
+     "id": "v046",
+     "cos": 0.898
+    },
+    {
+     "id": "v034",
+     "cos": 0.895
+    },
+    {
+     "id": "v035",
+     "cos": 0.876
+    }
+   ]
+  },
+  "v033": {
+   "cos_zh_ja": 0.864,
+   "cos_zh_en": 0.771,
+   "cos_ja_en": 0.83,
+   "nearest": [
+    {
+     "id": "v049",
+     "cos": 0.865
+    },
+    {
+     "id": "v048",
+     "cos": 0.832
+    },
+    {
+     "id": "v091",
+     "cos": 0.828
+    }
+   ]
+  },
+  "v034": {
+   "cos_zh_ja": 0.865,
+   "cos_zh_en": 0.773,
+   "cos_ja_en": 0.779,
+   "nearest": [
+    {
+     "id": "v032",
+     "cos": 0.895
+    },
+    {
+     "id": "v046",
+     "cos": 0.889
+    },
+    {
+     "id": "v021",
+     "cos": 0.889
+    }
+   ]
+  },
+  "v035": {
+   "cos_zh_ja": 0.865,
+   "cos_zh_en": 0.809,
+   "cos_ja_en": 0.843,
+   "nearest": [
+    {
+     "id": "v032",
+     "cos": 0.876
+    },
+    {
+     "id": "v031",
+     "cos": 0.866
+    },
+    {
+     "id": "v010",
+     "cos": 0.864
+    }
+   ]
+  },
+  "v036": {
+   "cos_zh_ja": 0.878,
+   "cos_zh_en": 0.833,
+   "cos_ja_en": 0.847,
+   "nearest": [
+    {
+     "id": "v032",
+     "cos": 0.815
+    },
+    {
+     "id": "v046",
+     "cos": 0.769
+    },
+    {
+     "id": "v034",
+     "cos": 0.731
+    }
+   ]
+  },
+  "v037": {
+   "cos_zh_ja": 0.846,
+   "cos_zh_en": 0.822,
+   "cos_ja_en": 0.853,
+   "nearest": [
+    {
+     "id": "v035",
+     "cos": 0.853
+    },
+    {
+     "id": "v032",
+     "cos": 0.828
+    },
+    {
+     "id": "v010",
+     "cos": 0.824
+    }
+   ]
+  },
+  "v038": {
+   "cos_zh_ja": 0.882,
+   "cos_zh_en": 0.767,
+   "cos_ja_en": 0.843,
+   "nearest": [
+    {
+     "id": "v005",
+     "cos": 0.889
+    },
+    {
+     "id": "v039",
+     "cos": 0.881
+    },
+    {
+     "id": "v028",
+     "cos": 0.879
+    }
+   ]
+  },
+  "v039": {
+   "cos_zh_ja": 0.882,
+   "cos_zh_en": 0.776,
+   "cos_ja_en": 0.862,
+   "nearest": [
+    {
+     "id": "v021",
+     "cos": 0.892
+    },
+    {
+     "id": "v025",
+     "cos": 0.885
+    },
+    {
+     "id": "v028",
+     "cos": 0.884
+    }
+   ]
+  },
+  "v040": {
+   "cos_zh_ja": 0.88,
+   "cos_zh_en": 0.788,
+   "cos_ja_en": 0.863,
+   "nearest": [
+    {
+     "id": "v059",
+     "cos": 0.887
+    },
+    {
+     "id": "v005",
+     "cos": 0.872
+    },
+    {
+     "id": "v003",
+     "cos": 0.864
+    }
+   ]
+  },
+  "v041": {
+   "cos_zh_ja": 0.91,
+   "cos_zh_en": 0.804,
+   "cos_ja_en": 0.865,
+   "nearest": [
+    {
+     "id": "v049",
+     "cos": 0.891
+    },
+    {
+     "id": "v001",
+     "cos": 0.882
+    },
+    {
+     "id": "v044",
+     "cos": 0.865
+    }
+   ]
+  },
+  "v042": {
+   "cos_zh_ja": 0.84,
+   "cos_zh_en": 0.783,
+   "cos_ja_en": 0.875,
+   "nearest": [
+    {
+     "id": "v032",
+     "cos": 0.784
+    },
+    {
+     "id": "v046",
+     "cos": 0.779
+    },
+    {
+     "id": "v004",
+     "cos": 0.766
+    }
+   ]
+  },
+  "v043": {
+   "cos_zh_ja": 0.849,
+   "cos_zh_en": 0.737,
+   "cos_ja_en": 0.782,
+   "nearest": [
+    {
+     "id": "v002",
+     "cos": 0.752
+    },
+    {
+     "id": "v056",
+     "cos": 0.741
+    },
+    {
+     "id": "v076",
+     "cos": 0.736
+    }
+   ]
+  },
+  "v044": {
+   "cos_zh_ja": 0.85,
+   "cos_zh_en": 0.782,
+   "cos_ja_en": 0.9,
+   "nearest": [
+    {
+     "id": "v060",
+     "cos": 0.922
+    },
+    {
+     "id": "v007",
+     "cos": 0.902
+    },
+    {
+     "id": "v047",
+     "cos": 0.881
+    }
+   ]
+  },
+  "v045": {
+   "cos_zh_ja": 0.885,
+   "cos_zh_en": 0.709,
+   "cos_ja_en": 0.791,
+   "nearest": [
+    {
+     "id": "v014",
+     "cos": 0.868
+    },
+    {
+     "id": "v050",
+     "cos": 0.856
+    },
+    {
+     "id": "v003",
+     "cos": 0.846
+    }
+   ]
+  },
+  "v046": {
+   "cos_zh_ja": 0.768,
+   "cos_zh_en": 0.73,
+   "cos_ja_en": 0.85,
+   "nearest": [
+    {
+     "id": "v032",
+     "cos": 0.898
+    },
+    {
+     "id": "v034",
+     "cos": 0.889
+    },
+    {
+     "id": "v099",
+     "cos": 0.877
+    }
+   ]
+  },
+  "v047": {
+   "cos_zh_ja": 0.862,
+   "cos_zh_en": 0.797,
+   "cos_ja_en": 0.893,
+   "nearest": [
+    {
+     "id": "v092",
+     "cos": 0.891
+    },
+    {
+     "id": "v060",
+     "cos": 0.888
+    },
+    {
+     "id": "v007",
+     "cos": 0.885
+    }
+   ]
+  },
+  "v048": {
+   "cos_zh_ja": 0.847,
+   "cos_zh_en": 0.782,
+   "cos_ja_en": 0.871,
+   "nearest": [
+    {
+     "id": "v094",
+     "cos": 0.883
+    },
+    {
+     "id": "v004",
+     "cos": 0.881
+    },
+    {
+     "id": "v032",
+     "cos": 0.863
+    }
+   ]
+  },
+  "v049": {
+   "cos_zh_ja": 0.864,
+   "cos_zh_en": 0.829,
+   "cos_ja_en": 0.811,
+   "nearest": [
+    {
+     "id": "v007",
+     "cos": 0.894
+    },
+    {
+     "id": "v041",
+     "cos": 0.891
+    },
+    {
+     "id": "v004",
+     "cos": 0.887
+    }
+   ]
+  },
+  "v050": {
+   "cos_zh_ja": 0.854,
+   "cos_zh_en": 0.821,
+   "cos_ja_en": 0.847,
+   "nearest": [
+    {
+     "id": "v003",
+     "cos": 0.868
+    },
+    {
+     "id": "v039",
+     "cos": 0.856
+    },
+    {
+     "id": "v045",
+     "cos": 0.856
+    }
+   ]
+  },
+  "v051": {
+   "cos_zh_ja": 0.909,
+   "cos_zh_en": 0.837,
+   "cos_ja_en": 0.906,
+   "nearest": [
+    {
+     "id": "v079",
+     "cos": 0.885
+    },
+    {
+     "id": "v100",
+     "cos": 0.876
+    },
+    {
+     "id": "v092",
+     "cos": 0.854
+    }
+   ]
+  },
+  "v052": {
+   "cos_zh_ja": 0.829,
+   "cos_zh_en": 0.761,
+   "cos_ja_en": 0.804,
+   "nearest": [
+    {
+     "id": "v074",
+     "cos": 0.842
+    },
+    {
+     "id": "v053",
+     "cos": 0.832
+    },
+    {
+     "id": "v077",
+     "cos": 0.812
+    }
+   ]
+  },
+  "v053": {
+   "cos_zh_ja": 0.833,
+   "cos_zh_en": 0.683,
+   "cos_ja_en": 0.711,
+   "nearest": [
+    {
+     "id": "v077",
+     "cos": 0.856
+    },
+    {
+     "id": "v062",
+     "cos": 0.838
+    },
+    {
+     "id": "v052",
+     "cos": 0.832
+    }
+   ]
+  },
+  "v054": {
+   "cos_zh_ja": 0.834,
+   "cos_zh_en": 0.815,
+   "cos_ja_en": 0.875,
+   "nearest": [
+    {
+     "id": "v049",
+     "cos": 0.872
+    },
+    {
+     "id": "v098",
+     "cos": 0.821
+    },
+    {
+     "id": "v033",
+     "cos": 0.82
+    }
+   ]
+  },
+  "v055": {
+   "cos_zh_ja": 0.83,
+   "cos_zh_en": 0.772,
+   "cos_ja_en": 0.871,
+   "nearest": [
+    {
+     "id": "v083",
+     "cos": 0.848
+    },
+    {
+     "id": "v014",
+     "cos": 0.829
+    },
+    {
+     "id": "v045",
+     "cos": 0.794
+    }
+   ]
+  },
+  "v056": {
+   "cos_zh_ja": 0.857,
+   "cos_zh_en": 0.748,
+   "cos_ja_en": 0.794,
+   "nearest": [
+    {
+     "id": "v096",
+     "cos": 0.867
+    },
+    {
+     "id": "v092",
+     "cos": 0.842
+    },
+    {
+     "id": "v044",
+     "cos": 0.836
+    }
+   ]
+  },
+  "v057": {
+   "cos_zh_ja": 0.802,
+   "cos_zh_en": 0.727,
+   "cos_ja_en": 0.784,
+   "nearest": [
+    {
+     "id": "v092",
+     "cos": 0.828
+    },
+    {
+     "id": "v047",
+     "cos": 0.824
+    },
+    {
+     "id": "v056",
+     "cos": 0.816
+    }
+   ]
+  },
+  "v058": {
+   "cos_zh_ja": 0.875,
+   "cos_zh_en": 0.802,
+   "cos_ja_en": 0.884,
+   "nearest": [
+    {
+     "id": "v073",
+     "cos": 0.84
+    },
+    {
+     "id": "v051",
+     "cos": 0.813
+    },
+    {
+     "id": "v015",
+     "cos": 0.812
+    }
+   ]
+  },
+  "v059": {
+   "cos_zh_ja": 0.893,
+   "cos_zh_en": 0.802,
+   "cos_ja_en": 0.841,
+   "nearest": [
+    {
+     "id": "v040",
+     "cos": 0.887
+    },
+    {
+     "id": "v083",
+     "cos": 0.809
+    },
+    {
+     "id": "v004",
+     "cos": 0.803
+    }
+   ]
+  },
+  "v060": {
+   "cos_zh_ja": 0.855,
+   "cos_zh_en": 0.856,
+   "cos_ja_en": 0.895,
+   "nearest": [
+    {
+     "id": "v044",
+     "cos": 0.922
+    },
+    {
+     "id": "v100",
+     "cos": 0.906
+    },
+    {
+     "id": "v047",
+     "cos": 0.888
+    }
+   ]
+  },
+  "v061": {
+   "cos_zh_ja": 0.814,
+   "cos_zh_en": 0.765,
+   "cos_ja_en": 0.861,
+   "nearest": [
+    {
+     "id": "v021",
+     "cos": 0.894
+    },
+    {
+     "id": "v063",
+     "cos": 0.889
+    },
+    {
+     "id": "v005",
+     "cos": 0.877
+    }
+   ]
+  },
+  "v062": {
+   "cos_zh_ja": 0.837,
+   "cos_zh_en": 0.796,
+   "cos_ja_en": 0.859,
+   "nearest": [
+    {
+     "id": "v053",
+     "cos": 0.838
+    },
+    {
+     "id": "v078",
+     "cos": 0.822
+    },
+    {
+     "id": "v077",
+     "cos": 0.819
+    }
+   ]
+  },
+  "v063": {
+   "cos_zh_ja": 0.777,
+   "cos_zh_en": 0.799,
+   "cos_ja_en": 0.81,
+   "nearest": [
+    {
+     "id": "v068",
+     "cos": 0.893
+    },
+    {
+     "id": "v061",
+     "cos": 0.889
+    },
+    {
+     "id": "v024",
+     "cos": 0.889
+    }
+   ]
+  },
+  "v064": {
+   "cos_zh_ja": 0.778,
+   "cos_zh_en": 0.719,
+   "cos_ja_en": 0.832,
+   "nearest": [
+    {
+     "id": "v068",
+     "cos": 0.828
+    },
+    {
+     "id": "v063",
+     "cos": 0.8
+    },
+    {
+     "id": "v025",
+     "cos": 0.798
+    }
+   ]
+  },
+  "v065": {
+   "cos_zh_ja": 0.863,
+   "cos_zh_en": 0.738,
+   "cos_ja_en": 0.852,
+   "nearest": [
+    {
+     "id": "v026",
+     "cos": 0.845
+    },
+    {
+     "id": "v039",
+     "cos": 0.831
+    },
+    {
+     "id": "v046",
+     "cos": 0.823
+    }
+   ]
+  },
+  "v066": {
+   "cos_zh_ja": 0.89,
+   "cos_zh_en": 0.811,
+   "cos_ja_en": 0.872,
+   "nearest": [
+    {
+     "id": "v013",
+     "cos": 0.849
+    },
+    {
+     "id": "v012",
+     "cos": 0.846
+    },
+    {
+     "id": "v096",
+     "cos": 0.836
+    }
+   ]
+  },
+  "v067": {
+   "cos_zh_ja": 0.785,
+   "cos_zh_en": 0.756,
+   "cos_ja_en": 0.67,
+   "nearest": [
+    {
+     "id": "v082",
+     "cos": 0.735
+    },
+    {
+     "id": "v017",
+     "cos": 0.72
+    },
+    {
+     "id": "v078",
+     "cos": 0.72
+    }
+   ]
+  },
+  "v068": {
+   "cos_zh_ja": 0.817,
+   "cos_zh_en": 0.711,
+   "cos_ja_en": 0.829,
+   "nearest": [
+    {
+     "id": "v063",
+     "cos": 0.893
+    },
+    {
+     "id": "v025",
+     "cos": 0.886
+    },
+    {
+     "id": "v097",
+     "cos": 0.852
+    }
+   ]
+  },
+  "v069": {
+   "cos_zh_ja": 0.879,
+   "cos_zh_en": 0.738,
+   "cos_ja_en": 0.79,
+   "nearest": [
+    {
+     "id": "v021",
+     "cos": 0.847
+    },
+    {
+     "id": "v070",
+     "cos": 0.841
+    },
+    {
+     "id": "v024",
+     "cos": 0.836
+    }
+   ]
+  },
+  "v070": {
+   "cos_zh_ja": 0.874,
+   "cos_zh_en": 0.765,
+   "cos_ja_en": 0.814,
+   "nearest": [
+    {
+     "id": "v097",
+     "cos": 0.876
+    },
+    {
+     "id": "v024",
+     "cos": 0.845
+    },
+    {
+     "id": "v039",
+     "cos": 0.845
+    }
+   ]
+  },
+  "v071": {
+   "cos_zh_ja": 0.771,
+   "cos_zh_en": 0.725,
+   "cos_ja_en": 0.778,
+   "nearest": [
+    {
+     "id": "v074",
+     "cos": 0.824
+    },
+    {
+     "id": "v052",
+     "cos": 0.726
+    },
+    {
+     "id": "v075",
+     "cos": 0.72
+    }
+   ]
+  },
+  "v072": {
+   "cos_zh_ja": 0.792,
+   "cos_zh_en": 0.722,
+   "cos_ja_en": 0.779,
+   "nearest": [
+    {
+     "id": "v071",
+     "cos": 0.596
+    },
+    {
+     "id": "v074",
+     "cos": 0.536
+    },
+    {
+     "id": "v075",
+     "cos": 0.514
+    }
+   ]
+  },
+  "v073": {
+   "cos_zh_ja": 0.834,
+   "cos_zh_en": 0.802,
+   "cos_ja_en": 0.864,
+   "nearest": [
+    {
+     "id": "v079",
+     "cos": 0.865
+    },
+    {
+     "id": "v012",
+     "cos": 0.85
+    },
+    {
+     "id": "v016",
+     "cos": 0.849
+    }
+   ]
+  },
+  "v074": {
+   "cos_zh_ja": 0.864,
+   "cos_zh_en": 0.791,
+   "cos_ja_en": 0.851,
+   "nearest": [
+    {
+     "id": "v052",
+     "cos": 0.842
+    },
+    {
+     "id": "v071",
+     "cos": 0.824
+    },
+    {
+     "id": "v077",
+     "cos": 0.823
+    }
+   ]
+  },
+  "v075": {
+   "cos_zh_ja": 0.828,
+   "cos_zh_en": 0.678,
+   "cos_ja_en": 0.823,
+   "nearest": [
+    {
+     "id": "v018",
+     "cos": 0.814
+    },
+    {
+     "id": "v077",
+     "cos": 0.807
+    },
+    {
+     "id": "v074",
+     "cos": 0.76
+    }
+   ]
+  },
+  "v076": {
+   "cos_zh_ja": 0.888,
+   "cos_zh_en": 0.768,
+   "cos_ja_en": 0.838,
+   "nearest": [
+    {
+     "id": "v056",
+     "cos": 0.751
+    },
+    {
+     "id": "v043",
+     "cos": 0.736
+    },
+    {
+     "id": "v008",
+     "cos": 0.72
+    }
+   ]
+  },
+  "v077": {
+   "cos_zh_ja": 0.844,
+   "cos_zh_en": 0.804,
+   "cos_ja_en": 0.882,
+   "nearest": [
+    {
+     "id": "v053",
+     "cos": 0.856
+    },
+    {
+     "id": "v018",
+     "cos": 0.85
+    },
+    {
+     "id": "v074",
+     "cos": 0.823
+    }
+   ]
+  },
+  "v078": {
+   "cos_zh_ja": 0.801,
+   "cos_zh_en": 0.739,
+   "cos_ja_en": 0.741,
+   "nearest": [
+    {
+     "id": "v062",
+     "cos": 0.822
+    },
+    {
+     "id": "v052",
+     "cos": 0.787
+    },
+    {
+     "id": "v017",
+     "cos": 0.779
+    }
+   ]
+  },
+  "v079": {
+   "cos_zh_ja": 0.859,
+   "cos_zh_en": 0.751,
+   "cos_ja_en": 0.803,
+   "nearest": [
+    {
+     "id": "v051",
+     "cos": 0.885
+    },
+    {
+     "id": "v012",
+     "cos": 0.879
+    },
+    {
+     "id": "v013",
+     "cos": 0.868
+    }
+   ]
+  },
+  "v080": {
+   "cos_zh_ja": 0.844,
+   "cos_zh_en": 0.786,
+   "cos_ja_en": 0.866,
+   "nearest": [
+    {
+     "id": "v014",
+     "cos": 0.848
+    },
+    {
+     "id": "v083",
+     "cos": 0.845
+    },
+    {
+     "id": "v045",
+     "cos": 0.802
+    }
+   ]
+  },
+  "v081": {
+   "cos_zh_ja": 0.812,
+   "cos_zh_en": 0.749,
+   "cos_ja_en": 0.811,
+   "nearest": [
+    {
+     "id": "v014",
+     "cos": 0.762
+    },
+    {
+     "id": "v068",
+     "cos": 0.742
+    },
+    {
+     "id": "v082",
+     "cos": 0.739
+    }
+   ]
+  },
+  "v082": {
+   "cos_zh_ja": 0.81,
+   "cos_zh_en": 0.802,
+   "cos_ja_en": 0.839,
+   "nearest": [
+    {
+     "id": "v030",
+     "cos": 0.846
+    },
+    {
+     "id": "v017",
+     "cos": 0.839
+    },
+    {
+     "id": "v045",
+     "cos": 0.779
+    }
+   ]
+  },
+  "v083": {
+   "cos_zh_ja": 0.851,
+   "cos_zh_en": 0.773,
+   "cos_ja_en": 0.817,
+   "nearest": [
+    {
+     "id": "v063",
+     "cos": 0.881
+    },
+    {
+     "id": "v038",
+     "cos": 0.854
+    },
+    {
+     "id": "v055",
+     "cos": 0.848
+    }
+   ]
+  },
+  "v084": {
+   "cos_zh_ja": 0.768,
+   "cos_zh_en": 0.627,
+   "cos_ja_en": 0.745,
+   "nearest": [
+    {
+     "id": "v088",
+     "cos": 0.633
+    },
+    {
+     "id": "v090",
+     "cos": 0.569
+    },
+    {
+     "id": "v085",
+     "cos": 0.549
+    }
+   ]
+  },
+  "v085": {
+   "cos_zh_ja": 0.85,
+   "cos_zh_en": 0.728,
+   "cos_ja_en": 0.826,
+   "nearest": [
+    {
+     "id": "v086",
+     "cos": 0.684
+    },
+    {
+     "id": "v089",
+     "cos": 0.654
+    },
+    {
+     "id": "v090",
+     "cos": 0.625
+    }
+   ]
+  },
+  "v086": {
+   "cos_zh_ja": 0.88,
+   "cos_zh_en": 0.824,
+   "cos_ja_en": 0.9,
+   "nearest": [
+    {
+     "id": "v087",
+     "cos": 0.834
+    },
+    {
+     "id": "v090",
+     "cos": 0.76
+    },
+    {
+     "id": "v085",
+     "cos": 0.684
+    }
+   ]
+  },
+  "v087": {
+   "cos_zh_ja": 0.874,
+   "cos_zh_en": 0.834,
+   "cos_ja_en": 0.838,
+   "nearest": [
+    {
+     "id": "v086",
+     "cos": 0.834
+    },
+    {
+     "id": "v090",
+     "cos": 0.764
+    },
+    {
+     "id": "v089",
+     "cos": 0.668
+    }
+   ]
+  },
+  "v088": {
+   "cos_zh_ja": 0.866,
+   "cos_zh_en": 0.795,
+   "cos_ja_en": 0.889,
+   "nearest": [
+    {
+     "id": "v090",
+     "cos": 0.744
+    },
+    {
+     "id": "v084",
+     "cos": 0.633
+    },
+    {
+     "id": "v051",
+     "cos": 0.552
+    }
+   ]
+  },
+  "v089": {
+   "cos_zh_ja": 0.804,
+   "cos_zh_en": 0.76,
+   "cos_ja_en": 0.821,
+   "nearest": [
+    {
+     "id": "v086",
+     "cos": 0.669
+    },
+    {
+     "id": "v087",
+     "cos": 0.668
+    },
+    {
+     "id": "v085",
+     "cos": 0.654
+    }
+   ]
+  },
+  "v090": {
+   "cos_zh_ja": 0.884,
+   "cos_zh_en": 0.857,
+   "cos_ja_en": 0.886,
+   "nearest": [
+    {
+     "id": "v087",
+     "cos": 0.764
+    },
+    {
+     "id": "v086",
+     "cos": 0.76
+    },
+    {
+     "id": "v088",
+     "cos": 0.744
+    }
+   ]
+  },
+  "v091": {
+   "cos_zh_ja": 0.889,
+   "cos_zh_en": 0.832,
+   "cos_ja_en": 0.856,
+   "nearest": [
+    {
+     "id": "v094",
+     "cos": 0.884
+    },
+    {
+     "id": "v049",
+     "cos": 0.847
+    },
+    {
+     "id": "v048",
+     "cos": 0.846
+    }
+   ]
+  },
+  "v092": {
+   "cos_zh_ja": 0.884,
+   "cos_zh_en": 0.845,
+   "cos_ja_en": 0.898,
+   "nearest": [
+    {
+     "id": "v096",
+     "cos": 0.907
+    },
+    {
+     "id": "v100",
+     "cos": 0.902
+    },
+    {
+     "id": "v047",
+     "cos": 0.891
+    }
+   ]
+  },
+  "v093": {
+   "cos_zh_ja": 0.856,
+   "cos_zh_en": 0.805,
+   "cos_ja_en": 0.86,
+   "nearest": [
+    {
+     "id": "v097",
+     "cos": 0.89
+    },
+    {
+     "id": "v063",
+     "cos": 0.886
+    },
+    {
+     "id": "v028",
+     "cos": 0.878
+    }
+   ]
+  },
+  "v094": {
+   "cos_zh_ja": 0.838,
+   "cos_zh_en": 0.734,
+   "cos_ja_en": 0.861,
+   "nearest": [
+    {
+     "id": "v091",
+     "cos": 0.884
+    },
+    {
+     "id": "v048",
+     "cos": 0.883
+    },
+    {
+     "id": "v049",
+     "cos": 0.864
+    }
+   ]
+  },
+  "v095": {
+   "cos_zh_ja": 0.759,
+   "cos_zh_en": 0.66,
+   "cos_ja_en": 0.842,
+   "nearest": [
+    {
+     "id": "v057",
+     "cos": 0.801
+    },
+    {
+     "id": "v041",
+     "cos": 0.782
+    },
+    {
+     "id": "v049",
+     "cos": 0.749
+    }
+   ]
+  },
+  "v096": {
+   "cos_zh_ja": 0.896,
+   "cos_zh_en": 0.838,
+   "cos_ja_en": 0.893,
+   "nearest": [
+    {
+     "id": "v092",
+     "cos": 0.907
+    },
+    {
+     "id": "v012",
+     "cos": 0.887
+    },
+    {
+     "id": "v060",
+     "cos": 0.879
+    }
+   ]
+  },
+  "v097": {
+   "cos_zh_ja": 0.846,
+   "cos_zh_en": 0.788,
+   "cos_ja_en": 0.823,
+   "nearest": [
+    {
+     "id": "v093",
+     "cos": 0.89
+    },
+    {
+     "id": "v028",
+     "cos": 0.883
+    },
+    {
+     "id": "v070",
+     "cos": 0.876
+    }
+   ]
+  },
+  "v098": {
+   "cos_zh_ja": 0.791,
+   "cos_zh_en": 0.691,
+   "cos_ja_en": 0.81,
+   "nearest": [
+    {
+     "id": "v049",
+     "cos": 0.827
+    },
+    {
+     "id": "v054",
+     "cos": 0.821
+    },
+    {
+     "id": "v007",
+     "cos": 0.814
+    }
+   ]
+  },
+  "v099": {
+   "cos_zh_ja": 0.769,
+   "cos_zh_en": 0.707,
+   "cos_ja_en": 0.871,
+   "nearest": [
+    {
+     "id": "v046",
+     "cos": 0.877
+    },
+    {
+     "id": "v034",
+     "cos": 0.866
+    },
+    {
+     "id": "v032",
+     "cos": 0.824
+    }
+   ]
+  },
+  "v100": {
+   "cos_zh_ja": 0.898,
+   "cos_zh_en": 0.832,
+   "cos_ja_en": 0.911,
+   "nearest": [
+    {
+     "id": "v012",
+     "cos": 0.906
+    },
+    {
+     "id": "v060",
+     "cos": 0.906
+    },
+    {
+     "id": "v092",
+     "cos": 0.902
+    }
+   ]
+  }
+ },
+ "summary_zh_voices": {
+  "voices": 100,
+  "mean_cos": 0.572,
+  "pairs_over_0.80": 471,
+  "pairs_over_0.90": 6,
+  "mean_nearest_cos": 0.851
+ }
+}
